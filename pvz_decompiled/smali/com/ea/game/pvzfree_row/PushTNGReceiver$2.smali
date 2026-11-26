@@ -1,0 +1,99 @@
+.class Lcom/ea/game/pvzfree_row/PushTNGReceiver$2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/ea/eadp/pushnotification/listeners/IPushListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ea/game/pvzfree_row/PushTNGReceiver;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/ea/game/pvzfree_row/PushTNGReceiver;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ea/game/pvzfree_row/PushTNGReceiver;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/ea/game/pvzfree_row/PushTNGReceiver$2;->this$0:Lcom/ea/game/pvzfree_row/PushTNGReceiver;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onConnectionError(ILjava/lang/String;)V
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "IPushListener::onConnectionError() statusCode "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, " errorMsg: "
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/ea/game/pvzfree_row/PushTNGReceiver;->a(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public onGetInAppSuccess(ILjava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onRegistrationSuccess(ILjava/lang/String;)V
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "IPushListener::onRegistrationSuccess() statusCode "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, " registrationData: "
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/ea/game/pvzfree_row/PushTNGReceiver;->a(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public onTrackingSuccess(ILjava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method

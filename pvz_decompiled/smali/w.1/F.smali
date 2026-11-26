@@ -1,0 +1,140 @@
+.class public final Lw/F;
+.super LN3/k;
+.source "SourceFile"
+
+# interfaces
+.implements LM3/a;
+
+
+# static fields
+.field public static final o:Lw/F;
+
+.field public static final p:Lw/F;
+
+.field public static final q:Lw/F;
+
+
+# instance fields
+.field public final synthetic n:I
+
+
+# direct methods
+.method static synthetic constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lw/F;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    invoke-direct {v0, v1, v2}, Lw/F;-><init>(II)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lw/F;->o:Lw/F;
+
+    .line 9
+    .line 10
+    new-instance v0, Lw/F;
+
+    .line 11
+    .line 12
+    const/4 v1, 0x0
+
+    .line 13
+    const/4 v2, 0x1
+
+    .line 14
+    invoke-direct {v0, v1, v2}, Lw/F;-><init>(II)V
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Lw/F;->p:Lw/F;
+
+    .line 18
+    .line 19
+    new-instance v0, Lw/F;
+
+    .line 20
+    .line 21
+    const/4 v1, 0x0
+
+    .line 22
+    const/4 v2, 0x2
+
+    .line 23
+    invoke-direct {v0, v1, v2}, Lw/F;-><init>(II)V
+
+    .line 24
+    .line 25
+    .line 26
+    sput-object v0, Lw/F;->q:Lw/F;
+
+    .line 27
+    .line 28
+    return-void
+.end method
+
+.method public synthetic constructor <init>(II)V
+    .locals 0
+
+    .line 1
+    iput p2, p0, Lw/F;->n:I
+
+    invoke-direct {p0, p1}, LN3/k;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic d()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lw/F;->n:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 7
+    .line 8
+    return-object v0
+
+    .line 9
+    :pswitch_0
+    sget-object v0, Lz3/n;->a:Lz3/n;
+
+    .line 10
+    .line 11
+    return-object v0
+
+    .line 12
+    :pswitch_1
+    sget-object v0, Lz3/n;->a:Lz3/n;
+
+    .line 13
+    .line 14
+    return-object v0
+
+    .line 15
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

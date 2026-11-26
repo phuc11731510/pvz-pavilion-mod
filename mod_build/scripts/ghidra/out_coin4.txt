@@ -1,0 +1,126 @@
+INFO  Using log config file: jar:file:/D:/PvZ/tools/ghidra/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\7\AppData\Roaming\ghidra\ghidra_11.1.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\7\AppData\Roaming\ghidra\ghidra_11.1.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'ghidra.GhidraClassLoader' from 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. Already found at 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. (ClassSearcher)  
+INFO  Ignoring class 'generic.jar.GClassLoader' from 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. Already found at 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. (ClassSearcher)  
+INFO  Class search complete (726 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (1733 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (17 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/D:/PvZ/tools/ghidra/ghidra_11.1.2_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    D:\PvZ\mod_build\scripts\ghidra
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Python\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-agent-frida\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-agent-dbgmodel-traceloader\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts (HeadlessAnalyzer)  
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unnamed module (file:/D:/PvZ/tools/ghidra/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Framework-Debugging/lib/jna-5.14.0.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\PvZ\tools\ghidra\proj\pvz (HeadlessAnalyzer)  
+INFO  Opening project: D:\PvZ\tools\ghidra\proj\pvz (HeadlessProject)  
+INFO  REPORT: Processing project file: /libfairy.so (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\PvZ\mod_build\scripts\ghidra\dec_coin4.py (HeadlessAnalyzer)  
+===== CALLERS of auto-collect loop 0x2002b0 (lief 0x1002b0) =====
+  ref from 0037a738 : NO FUNC (DATA)
+  ref from 001aca68 : NO FUNC (INDIRECTION)
+  ref from 001db8e4 : NO FUNC (DATA)
+  ref from 00160a75 : NO FUNC (DATA)
+  ref from 00160a78 : NO FUNC (DATA)
+  ref from 00160ae2 : NO FUNC (DATA)
+
+########## CALLER FUN_001eeaf4 @ 001eeaf4 (lief 0xeeaf4) call@001eecec ##########
+
+void FUN_001eeaf4(void)
+
+{
+  long lVar1;
+  undefined *puVar2;
+  undefined8 local_70;
+  long local_68;
+  
+  lVar1 = tpidr_el0;
+  local_68 = *(long *)(lVar1 + 0x28);
+  FUN_001eea48("OnHook");
+  puVar2 = PTR_DAT_0037a5a8;
+  local_70 = 0;
+  DAT_0038c118 = 0;
+  DAT_0038c108 = PTR_FUN_0037a708;
+  DAT_0038c110 = 0;
+  FUN_002bc57c(*(long *)PTR_DAT_0037a5a8 + 0x62a004,FUN_001f37d8,&local_70);
+  local_70 = 0;
+  DAT_0038c120 = PTR_FUN_0037a710;
+  DAT_0038c128 = 0;
+  DAT_0038c130 = 0;
+  FUN_002bc57c(*(long *)puVar2 + 0x64d634,FUN_001f37f8,&local_70);
+  local_70 = 0;
+  DAT_0038c138 = PTR_FUN_0037a718;
+  DAT_0038c140 = 0;
+  DAT_0038c148 = 0;
+  FUN_002bc57c(*(long *)puVar2 + 0x6274c0,FUN_001f3818,&local_70);
+  local_70 = 0;
+  DAT_0038c150 = PTR_FUN_0037a720;
+  DAT_0038c158 = 0;
+  DAT_0038c160 = 0;
+  FUN_002bc57c(*(long *)puVar2 + 0x642848,FUN_001f3838,&local_70);
+  local_70 = 0;
+  DAT_0038c168 = PTR_FUN_0037a728;
+  DAT_0038c170 = 0;
+  DAT_0038c178 = 0;
+  FUN_002bc57c(*(long *)puVar2 + 0x645310,FUN_001f3858,&local_70);
+  local_70 = 0;
+  DAT_0038c180 = PTR_FUN_0037a730;
+  DAT_0038c188 = 0;
+  DAT_0038c190 = 0;
+  FUN_002bc57c(*(long *)puVar2 + 0x643258,FUN_001f3878,&local_70);
+  local_70 = 0;
+  DAT_0038c198 = PTR_FUN_0037a738;
+  DAT_0038c1a0 = 0;
+  DAT_0038c1a8 = 0;
+  FUN_002bc57c(*(long *)puVar2 + 0x640db4,FUN_001f3898,&local_70);
+  local_70 = 0;
+  DAT_0038c1b0 = PTR_FUN_0037a740;
+  DAT_0038c1b8 = 0;
+  DAT_0038c1c0 = 0;
+  FUN_002bc57c(*(long *)puVar2 + 0x62c8dc,FUN_001f38b8,&local_70);
+  local_70 = 0;
+  DAT_0038c1c8 = PTR_FUN_0037a748;
+  DAT_0038c1d0 = 0;
+  DAT_0038c1d8 = 0;
+  FUN_002bc57c(*(long *)puVar2 + 0x633a08,FUN_001f38d8,&local_70);
+  local_70 = 0;
+  DAT_0038c1e0 = PTR_FUN_0037a5b8;
+  DAT_0038c1e8 = 0;
+  DAT_0038c1f0 =
+
+===== total distinct callers = 1 =====
+INFO  REPORT: Save succeeded for processed file: /libfairy.so (HeadlessAnalyzer)  

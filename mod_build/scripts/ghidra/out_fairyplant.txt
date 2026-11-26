@@ -1,0 +1,644 @@
+INFO  Using log config file: jar:file:/D:/PvZ/tools/ghidra/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\7\AppData\Roaming\ghidra\ghidra_11.1.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\7\AppData\Roaming\ghidra\ghidra_11.1.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'ghidra.GhidraClassLoader' from 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. Already found at 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. (ClassSearcher)  
+INFO  Ignoring class 'generic.jar.GClassLoader' from 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. Already found at 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. (ClassSearcher)  
+INFO  Class search complete (2788 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (6484 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (17 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\PvZ\mod_build\scripts\ghidra
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Python\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-agent-frida\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-agent-dbgmodel-traceloader\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\PvZ\tools\ghidra\proj\pvz (HeadlessAnalyzer)  
+INFO  Opening project: D:\PvZ\tools\ghidra\proj\pvz (HeadlessProject)  
+INFO  REPORT: Processing project file: /libfairy.so (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\PvZ\mod_build\scripts\ghidra\dec_fairyplant.py (HeadlessAnalyzer)  
+########## fairyManualPlant_206d5c @ 0x206d5c (func 00206d5c) ##########
+
+void FUN_00206d5c(long param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  uint uVar1;
+  long lVar2;
+  bool bVar3;
+  bool bVar4;
+  undefined *puVar5;
+  int iVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  uint uVar9;
+  uint uVar10;
+  int iVar11;
+  ulong uVar12;
+  ulong uVar13;
+  undefined8 uVar14;
+  long lVar15;
+  long lVar16;
+  code *pcVar17;
+  uint uVar18;
+  bool bVar19;
+  undefined4 local_d4;
+  undefined auStack_c8 [8];
+  long local_c0;
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  long local_a8;
+  undefined auStack_98 [24];
+  undefined auStack_80 [24];
+  long local_68;
+  
+  puVar5 = PTR_DAT_0037a5a8;
+  lVar2 = tpidr_el0;
+  local_68 = *(long *)(lVar2 + 0x28);
+  if (param_4 < 0) {
+    (*(code *)(*(long *)PTR_DAT_0037a5a8 + 0x62b1d4))(param_1);
+    uVar12 = *(ulong *)(param_1 + 0x118);
+    lVar15 = *(long *)puVar5;
+    if (*(long *)(lVar2 + 0x28) == local_68) {
+LAB_00206fec:
+                    /* WARNING: Could not recover jumptable at 0x00207014. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (*(code *)(lVar15 + 0x691a10))(uVar12,9);
+      return;
+    }
+    goto LAB_00208d40;
+  }
+  uVar12 = (*(code *)(*(long *)PTR_DAT_0037a5a8 + 0x6ae968))(*(undefined8 *)(param_1 + 0x118));
+  if ((uVar12 & 1) != 0) {
+    uVar12 = *(ulong *)(param_1 + 0x498);
+    if (*(long *)(lVar2 + 0x28) == local_68) {
+                    /* WARNING: Could not recover jumptable at 0x00206e08. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (*(code *)(*(long *)puVar5 + 0x669834))(uVar12,param_2,param_3,param_4);
+      return;
+    }
+    goto LAB_00208d40;
+  }
+  iVar6 = (*(code *)(*(long *)puVar5 + 0x631060))(param_1);
+  uVar7 = (*(code *)(*(long *)puVar5 + 0x6e21f8))(param_2);
+  uVar8 = (*(code *)(*(long *)puVar5 + 0x6e21f8))(param_3);
+  uVar9 = (*(code *)(*(long *)puVar5 + 0x6363bc))(param_1,uVar7,uVar8,iVar6);
+  uVar7 = (*(code *)(*(long *)puVar5 + 0x6e21f8))(param_2);
+  uVar8 = (*(code *)(*(long *)puVar5 + 0x6e21f8))(param_3);
+  uVar10 = (*(code *)(*(long *)puVar5 + 0x636414))(param_1,uVar7,uVar8,iVar6);
+  if ((8 < uVar9) || (5 < uVar10)) {
+    (*(code *)(*(long *)puVar5 + 0x62b1d4))(param_1);
+    uVar12 = *(ulong *)(param_1 + 0x118);
+    lVar15 = *(long *)puVar5;
+    if (*(long *)(lVar2 + 0x28) == local_68) goto LAB_00206fec;
+    goto LAB_00208d40;
+  }
+  iVar11 = FUN_00201bf0(param_1,uVar9,uVar10,iVar6,0);
+  if (iVar11 == 0) {
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x3d);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0xe);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x10);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0xf);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0xd);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0xc);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0xb);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,10);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x1f);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x1d);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x1e);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x1c);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x1a);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x1b);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x19);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x18);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x17);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,5);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,6);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,7);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,8);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,9);
+    (*(code *)(*(long *)puVar5 + 0x62f454))(param_1,0x3f);
+    if (((*(char *)(*(long *)(param_1 + 0x118) + 0xc58) == '\0') &&
+        (*(int *)(*(long *)(*(long *)(param_1 + 0x478) + 0x10) + 0x44) == 1)) &&
+       (uVar12 = FUN_0020595c(param_1), (uVar12 & 1) == 0)) {
+      lVar15 = *(long *)(*(long *)(param_1 + 0x478) + 0x10);
+      uVar7 = (*(code *)(*(long *)puVar5 + 0x636664))
+                        (param_1,*(undefined4 *)(lVar15 + 0x3c),*(undefined4 *)(lVar15 + 0x40));
+      uVar12 = FUN_00208d48(param_1,uVar7);
+      if ((uVar12 & 1) == 0) {
+        if (*(long *)(lVar2 + 0x28) == local_68) {
+                    /* WARNING: Could not recover jumptable at 0x0020775c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+          (*(code *)(*(long *)puVar5 + 0x62b1d4))(param_1);
+          return;
+        }
+        goto LAB_00208d40;
+      }
+    }
+    lVar15 = (*(code *)(*(long *)puVar5 + 0x631f70))(param_1,uVar9,uVar10,6);
+    if (lVar15 == 0) {
+      bVar3 = false;
+      local_d4 = 0;
+LAB_0020755c:
+      if (iVar6 != 0x1e) goto LAB_002075a8;
+      lVar15 = (*(code *)(*(long *)puVar5 + 0x631f70))(param_1,uVar9,uVar10,8);
+      if ((lVar15 != 0) && (*(int *)(lVar15 + 0x38) == 0x1e)) {
+        FUN_0021b684();
+      }
+      bVar4 = true;
+    }
+    else {
+      uVar12 = (*(code *)(*(long *)puVar5 + 0x707e48))(lVar15,iVar6);
+      if ((uVar12 & 1) == 0) {
+        local_d4 = 0;
+        bVar3 = false;
+      }
+      else {
+        if (iVar6 == 0x2a) {
+          if (*(char *)(lVar15 + 0x157) == '\0') {
+            local_d4 = 0;
+            bVar3 = true;
+          }
+          else {
+            bVar3 = false;
+            local_d4 = *(undefined4 *)(lVar15 + 0x144);
+          }
+        }
+        else {
+          local_d4 = 0;
+          bVar3 = false;
+        }
+        FUN_0021b684(lVar15);
+      }
+      if ((iVar6 != 0x17) && (iVar6 != 3)) goto LAB_0020755c;
+      if (*(int *)(lVar15 + 0x38) == iVar6) {
+        FUN_0021b684(lVar15);
+      }
+LAB_002075a8:
+      if (iVar6 == 0x2b) {
+        uStack_b8 = 0;
+        local_c0 = 0;
+        local_a8 = 0;
+        uStack_b0 = 0;
+        (*(code *)(*(long *)puVar5 + 0x631d38))(param_1,uVar9,uVar10,&local_c0);
+        lVar15 = local_a8;
+        if (local_c0 != 0) {
+          FUN_0021b684();
+          lVar15 = local_a8;
+        }
+joined_r0x00207680:
+        if (lVar15 != 0) {
+          FUN_0021b684();
+        }
+      }
+      else if (iVar6 == 0x2f) {
+        lVar15 = (*(code *)(*(long *)puVar5 + 0x631f70))(param_1,uVar9 + 1,uVar10,6);
+        goto joined_r0x00207680;
+      }
+      bVar4 = false;
+    }
+    if ((*(long *)(param_1 + 0x478) != 0) &&
+       (lVar15 = *(long *)(*(long *)(param_1 + 0x478) + 0x10), lVar15 != 0)) {
+      if (*(int *)(lVar15 + 0x44) == 3) {
+        (*(code *)(*(long *)puVar5 + 0x7eedbc))
+                  (*(undefined8 *)(*(long *)(param_1 + 0x118) + 0xc60),
+                   *(undefined8 *)
+                    (*(long *)(param_1 + 0x148) + (ulong)*(ushort *)(lVar15 + 0x4c) * 0x10),uVar9,
+                   uVar10);
+      }
+      else if (*(int *)(lVar15 + 0x44) == 5) {
+        (*(code *)(*(long *)puVar5 + 0x7eeb3c))
+                  (*(undefined8 *)(*(long *)(param_1 + 0x118) + 0xc60),param_2,param_3);
+      }
+      else if (*(int *)(lVar15 + 0x44) == 2) {
+        (*(code *)(*(long *)puVar5 + 0x631878))
+                  (param_1,uVar9,uVar10,*(undefined4 *)(lVar15 + 0x3c),
+                   *(undefined4 *)(lVar15 + 0x40));
+        lVar16 = *(long *)(*(long *)(param_1 + 0x478) + 0x10);
+        lVar15 = *(long *)(*(long *)(param_1 + 0x198) + (ulong)*(ushort *)(lVar16 + 0x48) * 0x10);
+        *(undefined4 *)(lVar16 + 0x48) = 0;
+        if (lVar15 != 0) {
+          (*(code *)(*(long *)puVar5 + 0x670e80))();
+        }
+      }
+      else if (*(int *)(lVar15 + 0x44) == 1) {
+        uVar18 = *(uint *)(lVar15 + 0x3c);
+        uVar12 = (ulong)uVar18;
+        uVar7 = *(undefined4 *)(lVar15 + 0x40);
+        if (DAT_0038c020 == '\0') {
+LAB_00207958:
+          bVar19 = false;
+        }
+        else {
+          uVar13 = FUN_00202358(*(undefined8 *)(param_1 + 0x118));
+          bVar19 = false;
+          if (((uVar13 & 1) != 0) && (uVar18 < 0x35)) {
+            if ((&DAT_0038c022)[uVar12] == '\0') goto LAB_00207958;
+            bVar19 = true;
+            uVar7 = 0xffffffff;
+            uVar12 = 0x30;
+          }
+        }
+        lVar15 = (*(code *)(*(long *)puVar5 + 0x631878))(param_1,uVar9,uVar10,uVar12,uVar7);
+        if (bVar3) {
+          (*(code *)(*(long *)puVar5 + 0x6fdd74))(lVar15,0);
+        }
+        bVar3 = false;
+        if (DAT_0037ef90 == '\0') {
+          bVar3 = bVar19;
+        }
+        if (bVar3) {
+          FUN_0021b02c(lVar15);
+        }
+        *(undefined4 *)(lVar15 + 0x144) = local_d4;
+        FUN_0021fe18(*(long *)(param_1 + 0x228) +
+                     (long)*(int *)(*(long *)(*(long *)(param_1 + 0x478) + 0x10) + 0x38) * 0x68 +
+                     0x40);
+      }
+    }
+    uVar12 = FUN_00234f4c(*(undefined8 *)(param_1 + 0x118));
+    if (((uVar12 & 1) != 0) || (DAT_0038c0a1 != '\0')) {
+      uVar18 = 0;
+      do {
+        if ((uVar10 != uVar18) && (iVar11 = FUN_00201bf0(param_1,uVar9,uVar18,iVar6,0), iVar11 == 0)
+           ) {
+          if (((iVar6 == 0x17) || (iVar6 == 3)) &&
+             ((lVar15 = (*(code *)(*(long *)puVar5 + 0x631f70))(param_1,uVar9,uVar18,6), lVar15 != 0
+              && (*(int *)(lVar15 + 0x38) == iVar6)))) {
+            FUN_0021b684();
+          }
+          if (((bVar4) &&
+              (lVar15 = (*(code *)(*(long *)puVar5 + 0x631f70))(param_1,uVar9,uVar18,8), lVar15 != 0
+              )) && (*(int *)(lVar15 + 0x38) == 0x1e)) {
+            FUN_0021b684();
+          }
+          lVar15 = *(long *)(*(long *)(param_1 + 0x478) + 0x10);
+          uVar1 = *(uint *)(lVar15 + 0x3c);
+          uVar7 = *(undefined4 *)(lVar15 + 0x40);
+          if (*PTR_DAT_0037a538 != '\0') {
+            lVar15 = *(long *)(param_1 + 0x118);
+            uVar12 = (*(code *)(*(long *)puVar5 + 0x6ae968))(lVar15);
+            if ((((((uVar12 & 1) == 0) &&
+                  (uVar12 = (*(code *)(*(long *)puVar5 + 0x6a4fd4))(lVar15), (uVar12 & 1) == 0)) &&
+                 ((uVar12 = FUN_002348f4(lVar15), (uVar12 & 1) == 0 &&
+                  ((0x2b < *(uint *)(lVar15 + 0xc3c) ||
+                   ((1L << ((ulong)*(uint *)(lVar15 + 0xc3c) & 0x3f) & 0x80001940000U) == 0)))))) &&
+                (uVar1 < 0x35)) && ((&DAT_0038c022)[uVar1] != '\0')) {
+              (*(code *)(*(long *)puVar5 + 0x631878))(param_1,uVar9,uVar18,0x30,0xffffffff);
+              if (*PTR_DAT_0037a540 == '\0') {
+                FUN_0021b02c();
+              }
+              goto LAB_00207b54;
+            }
+          }
+          (*(code *)(*(long *)puVar5 + 0x631878))(param_1,uVar9,uVar18,(ulong)uVar1,uVar7);
+        }
+LAB_00207b54:
+        uVar18 = uVar18 + 1;
+      } while (uVar18 != 6);
+    }
+    iVar11 = *(int *)(param_1 + 0x58f0);
+    if (iVar11 == 2) {
+      uVar7 = 3;
+      if (1 < *(uint *)(param_1 + 0x15c)) {
+        uVar7 = 4;
+      }
+      (*(code *)(*(long *)puVar5 + 0x636804))(param_1,uVar7);
+      iVar11 = *(int *)(param_1 + 0x58f0);
+    }
+    if (iVar11 == 6) {
+      iVar11 = (*(code *)(*(long *)puVar5 + 0x63261c))(param_1);
+      if ((iVar6 == 1) && (iVar11 == 2)) {
+        (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+        (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_MORE_SUNFLOWERS]",auStack_80);
+                    /* try { // try from 00207ae8 to 00207aff has its CatchHandler @ 00208ca4 */
+        (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,3,0xffffffff,0);
+                    /* try { // try from 00207b08 to 00207b0f has its CatchHandler @ 00208ca0 */
+        (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+LAB_00207d04:
+        uVar12 = (*(code *)(*(long *)puVar5 + 0x7d62a0))(*(long *)(param_1 + 0x228) + 0xa8);
+        pcVar17 = (code *)(*(long *)puVar5 + 0x636804);
+        if ((uVar12 & 1) == 0) {
+          uVar14 = 7;
+        }
+        else {
+          uVar14 = 5;
+        }
+      }
+      else {
+        if (iVar11 < 3) goto LAB_00207d04;
+        uVar14 = 8;
+        pcVar17 = (code *)(*(long *)puVar5 + 0x636804);
+      }
+      (*pcVar17)(param_1,uVar14);
+    }
+    if (*(int *)(param_1 + 0x58f0) == 10) {
+      iVar6 = (*(code *)(*(long *)puVar5 + 0x63261c))(param_1);
+      if (iVar6 < 3) {
+        uVar12 = (*(code *)(*(long *)puVar5 + 0x7d62a0))(*(long *)(param_1 + 0x228) + 0xa8);
+        if ((uVar12 & 1) == 0) {
+          uVar14 = 0xb;
+        }
+        else {
+          uVar14 = 9;
+        }
+        (*(code *)(*(long *)puVar5 + 0x636804))(param_1,uVar14);
+      }
+      else {
+        (*(code *)(*(long *)puVar5 + 0x636804))(param_1,0xc);
+        (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+        (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_PLANT_SUNFLOWER5]",auStack_80);
+                    /* try { // try from 00207e20 to 00207e37 has its CatchHandler @ 00208c80 */
+        (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,4,0x3c,0);
+                    /* try { // try from 00207e40 to 00207e47 has its CatchHandler @ 00208c7c */
+        (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        *(undefined4 *)(param_1 + 0x58f8) = 0xffffffff;
+      }
+    }
+    uVar12 = (*(code *)(*(long *)puVar5 + 0x6aeab0))(*(undefined8 *)(param_1 + 0x118));
+    if ((uVar12 & 1) != 0) {
+      (**(code **)(**(long **)(param_1 + 0x118) + 0x1c0))(*(long **)(param_1 + 0x118),*DAT_00386bf0)
+      ;
+    }
+    uVar14 = 0;
+    pcVar17 = (code *)(*(long *)puVar5 + 0x63120c);
+LAB_002082ac:
+    uVar12 = (*pcVar17)(param_1,uVar14);
+  }
+  else {
+    if (iVar11 == 2) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))
+                (&local_c0,L"[ADVICE_GRAVEBUSTERS_ON_GRAVES]",auStack_80);
+                    /* try { // try from 00206f94 to 00206fab has its CatchHandler @ 00208d10 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,5,0);
+                    /* try { // try from 00206fb4 to 00206fbb has its CatchHandler @ 00208d0c */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x10) && (iVar11 == 3)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_LILYPAD_ON_WATER]",auStack_80);
+                    /* try { // try from 00207320 to 00207337 has its CatchHandler @ 00208cec */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,6,0);
+                    /* try { // try from 00207340 to 00207347 has its CatchHandler @ 00208ce8 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x13) && (iVar11 == 3)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_TANGLEKELP_ON_WATER]",auStack_80);
+                    /* try { // try from 002073b0 to 002073c7 has its CatchHandler @ 00208cc8 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,7,0);
+                    /* try { // try from 002073d0 to 002073d7 has its CatchHandler @ 00208cc4 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x18) && (iVar11 == 3)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_SEASHROOM_ON_WATER]",auStack_80);
+                    /* try { // try from 0020745c to 00207473 has its CatchHandler @ 00208c5c */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,8,0);
+                    /* try { // try from 0020747c to 00207483 has its CatchHandler @ 00208c58 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if (iVar11 == 7) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_NOT_PASSED_LINE]",auStack_80);
+                    /* try { // try from 0020780c to 00207823 has its CatchHandler @ 00208c14 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x17,0);
+                    /* try { // try from 0020782c to 00207833 has its CatchHandler @ 00208c10 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if (iVar11 == 4) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_POTATO_MINE_ON_LILY]",auStack_80);
+                    /* try { // try from 002074f8 to 0020750f has its CatchHandler @ 00208c38 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,9,0);
+                    /* try { // try from 00207518 to 0020751f has its CatchHandler @ 00208c34 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x28) && (iVar11 == 8)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_ONLY_ON_REPEATERS]",auStack_80);
+                    /* try { // try from 0020789c to 002078b3 has its CatchHandler @ 00208bf0 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x18,0);
+                    /* try { // try from 002078bc to 002078c3 has its CatchHandler @ 00208bec */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x2c) && (iVar11 == 8)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_ONLY_ON_MELONPULT]",auStack_80);
+                    /* try { // try from 0020792c to 00207943 has its CatchHandler @ 00208bcc */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x19,0);
+                    /* try { // try from 0020794c to 00207953 has its CatchHandler @ 00208bc8 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x29) && (iVar11 == 8)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_ONLY_ON_SUNFLOWER]",auStack_80);
+                    /* try { // try from 00207f20 to 00207f37 has its CatchHandler @ 00208ba8 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x1a,0);
+                    /* try { // try from 00207f40 to 00207f47 has its CatchHandler @ 00208ba4 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x2e) && (iVar11 == 8)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_ONLY_ON_SPIKEWEED]",auStack_80);
+                    /* try { // try from 00207fb0 to 00207fc7 has its CatchHandler @ 00208b84 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x1b,0);
+                    /* try { // try from 00207fd0 to 00207fd7 has its CatchHandler @ 00208b80 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x2f) && (iVar11 == 8)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_ONLY_ON_KERNELPULT]",auStack_80);
+                    /* try { // try from 00208044 to 0020805b has its CatchHandler @ 00208b64 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x1c,0);
+                    /* try { // try from 00208064 to 0020806b has its CatchHandler @ 00208b60 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x2d) && (iVar11 == 8)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_ONLY_ON_MAGNETSHROOM]",auStack_80)
+      ;
+                    /* try { // try from 002080e4 to 002080fb has its CatchHandler @ 00208b44 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x1d,0);
+                    /* try { // try from 00208104 to 0020810b has its CatchHandler @ 00208b40 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x2a) && (iVar11 == 8)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_ONLY_ON_FUMESHROOM]",auStack_80);
+                    /* try { // try from 00208178 to 0020818f has its CatchHandler @ 00208b24 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x1e,0);
+                    /* try { // try from 00208198 to 0020819f has its CatchHandler @ 00208b20 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else if ((iVar6 == 0x2b) && (iVar11 == 8)) {
+      (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+      (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_ONLY_ON_LILYPAD]",auStack_80);
+                    /* try { // try from 0020820c to 00208223 has its CatchHandler @ 00208b04 */
+      (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x1f,0);
+                    /* try { // try from 0020822c to 00208233 has its CatchHandler @ 00208b00 */
+      (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+    }
+    else {
+      switch(iVar11) {
+      case 5:
+        uVar12 = (*(code *)(*(long *)puVar5 + 0x694cbc))(*(undefined8 *)(param_1 + 0x118));
+        if (((uVar12 & 1) == 0) || (*(int *)(param_1 + 0x58bc) != 0x29)) {
+          (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+          (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_PLANT_NEED_POT2]",auStack_80);
+                    /* try { // try from 002087d4 to 002087eb has its CatchHandler @ 00208a20 */
+          (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0xb,0);
+                    /* try { // try from 002087f4 to 002087fb has its CatchHandler @ 00208a1c */
+          (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        }
+        else {
+          (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+          (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_PLANT_NEED_POT1]",auStack_80);
+                    /* try { // try from 00208394 to 002083ab has its CatchHandler @ 00208980 */
+          (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0xb,0);
+                    /* try { // try from 002083b4 to 002083bb has its CatchHandler @ 00208960 */
+          (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        }
+        break;
+      case 6:
+        uVar14 = FUN_002107a4(*(undefined8 *)(param_1 + 0x498),uVar9,uVar10);
+        (*(code *)(*(long *)puVar5 + 0x70c7bc))(&local_c0,uVar14,0xffffffff);
+                    /* try { // try from 002083fc to 0020840b has its CatchHandler @ 00208ae4 */
+        (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_c8,"EASTL basic_string");
+                    /* try { // try from 00208418 to 0020842b has its CatchHandler @ 00208a8c */
+        (*(code *)(*(long *)puVar5 + 0x33f380))(auStack_98,L"[ADVICE_WRONG_ART_TYPE]",auStack_c8);
+                    /* try { // try from 00208438 to 0020844f has its CatchHandler @ 00208a70 */
+        (*(code *)(*(long *)puVar5 + 0x852fd0))(auStack_80,auStack_98,L"{SEED}",&local_c0);
+                    /* try { // try from 00208458 to 0020845f has its CatchHandler @ 00208a6c */
+        (*(code *)(*(long *)puVar5 + 0x33d678))(auStack_98);
+                    /* try { // try from 00208470 to 00208487 has its CatchHandler @ 00208a50 */
+        (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,auStack_80,7,10,0);
+                    /* try { // try from 00208490 to 00208497 has its CatchHandler @ 00208a4c */
+        (*(code *)(*(long *)puVar5 + 0x33d678))(auStack_80);
+                    /* try { // try from 002084a0 to 002084a7 has its CatchHandler @ 00208a48 */
+        (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        break;
+      case 9:
+        (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+        (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_PLANT_NOT_ON_GRAVE]",auStack_80)
+        ;
+                    /* try { // try from 00208500 to 00208517 has its CatchHandler @ 00208ac8 */
+        (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0xc,0);
+                    /* try { // try from 00208520 to 00208527 has its CatchHandler @ 00208a44 */
+        (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        break;
+      case 10:
+        uVar12 = (*(code *)(*(long *)puVar5 + 0x6313d0))(param_1,uVar9,uVar10);
+        if ((uVar12 & 1) == 0) {
+          (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+          (*(code *)(*(long *)puVar5 + 0x33f380))
+                    (&local_c0,L"[ADVICE_PLANT_NOT_ON_CRATER]",auStack_80);
+                    /* try { // try from 002088c0 to 002088d7 has its CatchHandler @ 002089e4 */
+          (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0xd,0);
+                    /* try { // try from 002088e0 to 002088e7 has its CatchHandler @ 002089dc */
+          (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        }
+        else {
+          (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+          (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_CANT_PLANT_THERE]",auStack_80)
+          ;
+                    /* try { // try from 002085b4 to 002085cb has its CatchHandler @ 00208a00 */
+          (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0xe,0);
+                    /* try { // try from 002085d4 to 002085db has its CatchHandler @ 002089e0 */
+          (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        }
+        break;
+      case 0xb:
+        if ((*(int *)(*(long *)(param_1 + 0x118) + 0xc3c) == 0x2b) &&
+           (*(int *)(*(long *)(*(long *)(param_1 + 0x118) + 0xc60) + 0x118) == 3)) {
+          (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+          (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ZEN_ONLY_AQUATIC_PLANTS]",auStack_80)
+          ;
+                    /* try { // try from 00208660 to 00208677 has its CatchHandler @ 00208964 */
+          (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,9,0xffffffff,0);
+                    /* try { // try from 00208680 to 00208687 has its CatchHandler @ 0020895c */
+          (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        }
+        else if (iVar6 == 4) {
+          (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+          (*(code *)(*(long *)puVar5 + 0x33f380))(&local_c0,L"[ADVICE_CANT_PLANT_THERE]",auStack_80)
+          ;
+                    /* try { // try from 00208850 to 00208867 has its CatchHandler @ 002089c0 */
+          (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0xe,0);
+                    /* try { // try from 00208870 to 00208877 has its CatchHandler @ 002089a0 */
+          (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        }
+        else {
+          (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+          (*(code *)(*(long *)puVar5 + 0x33f380))
+                    (&local_c0,L"[ADVICE_PLANT_NOT_ON_WATER]",auStack_80);
+                    /* try { // try from 00208930 to 00208947 has its CatchHandler @ 002089a4 */
+          (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0xf,0);
+                    /* try { // try from 00208950 to 00208957 has its CatchHandler @ 0020899c */
+          (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        }
+        break;
+      case 0xc:
+        (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+        (*(code *)(*(long *)puVar5 + 0x33f380))
+                  (&local_c0,L"[ADVICE_PLANTING_NEEDS_GROUND]",auStack_80);
+                    /* try { // try from 002086e0 to 002086f7 has its CatchHandler @ 00208aac */
+        (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x10,0);
+                    /* try { // try from 00208700 to 00208707 has its CatchHandler @ 00208a40 */
+        (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+        break;
+      case 0xd:
+        (*(code *)(*(long *)puVar5 + 0x32fe6c))(auStack_80,"EASTL basic_string");
+        (*(code *)(*(long *)puVar5 + 0x33f380))
+                  (&local_c0,L"[ADVICE_PLANTING_NEED_SLEEPING]",auStack_80);
+                    /* try { // try from 00208760 to 00208777 has its CatchHandler @ 00208a90 */
+        (*(code *)(*(long *)puVar5 + 0x630cdc))(param_1,&local_c0,7,0x3d,0);
+                    /* try { // try from 00208780 to 00208787 has its CatchHandler @ 00208a3c */
+        (*(code *)(*(long *)puVar5 + 0x33d678))(&local_c0);
+      }
+    }
+    uVar12 = (*(code *)(*(long *)puVar5 + 0x636584))(param_1,3,0);
+    if (((uVar12 & 1) != 0) ||
+       (uVar12 = (*(code *)(*(long *)puVar5 + 0x6aeb70))(*(undefined8 *)(param_1 + 0x118)),
+       (uVar12 & 1) != 0)) {
+      (*(code *)(*(long *)puVar5 + 0x62b1d4))(param_1);
+      uVar14 = 9;
+      param_1 = *(long *)(param_1 + 0x118);
+      pcVar17 = (code *)(*(long *)puVar5 + 0x691a10);
+      goto LAB_002082ac;
+    }
+  }
+  if (*(long *)(lVar2 + 0x28) == local_68) {
+    return;
+  }
+LAB_00208d40:
+                    /* WARNING: Subroutine does not return */
+  __stack_chk_fail(uVar12);
+}
+
+
+INFO  REPORT: Save succeeded for processed file: /libfairy.so (HeadlessAnalyzer)  

@@ -1,0 +1,10 @@
+{
+    "Global_property": [
+        {
+            "VenisoAdsConfigVersion": 4,
+            "CountryCodeUrl": "https://tnt-geoip-prod.appspot.com/rest/agerequirements/ip",
+            "VenisoCountryCodes": "IN,ID,PH,TH,MY,VN,ZA",
+            "VenisoAdsEnabled": false
+        }
+    ]
+}

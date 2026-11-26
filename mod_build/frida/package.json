@@ -1,0 +1,1 @@
+{"name":"fogprobe","version":"1.0.0","private":true,"dependencies":{"frida-compile":"^19.0.5","frida-java-bridge":"^7.0.13"}}

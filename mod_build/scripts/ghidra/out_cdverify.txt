@@ -1,0 +1,140 @@
+INFO  Using log config file: jar:file:/D:/PvZ/tools/ghidra/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\7\AppData\Roaming\ghidra\ghidra_11.1.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\7\AppData\Roaming\ghidra\ghidra_11.1.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'ghidra.GhidraClassLoader' from 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. Already found at 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. (ClassSearcher)  
+INFO  Ignoring class 'generic.jar.GClassLoader' from 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. Already found at 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. (ClassSearcher)  
+INFO  Class search complete (3060 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (6800 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (17 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/D:/PvZ/tools/ghidra/ghidra_11.1.2_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    D:\PvZ\mod_build\scripts\ghidra
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Python\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-agent-frida\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-agent-dbgmodel-traceloader\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts (HeadlessAnalyzer)  
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unnamed module (file:/D:/PvZ/tools/ghidra/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Framework-Debugging/lib/jna-5.14.0.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\PvZ\tools\ghidra\proj\pvz (HeadlessAnalyzer)  
+INFO  Opening project: D:\PvZ\tools\ghidra\proj\pvz (HeadlessProject)  
+INFO  REPORT: Processing project file: /libpvz.so (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\PvZ\mod_build\scripts\ghidra\dec_cdverify.py (HeadlessAnalyzer)  
+########## StartRecharge @ 0x8d3128 ##########
+NO FUNC
+########## Update @ 0x8d63f4 ##########
+
+void FUN_008d63f4(long **param_1)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  if ((*(int *)(*param_1 + 0x188) == 3) && (*(int *)(param_1 + 9) != -1)) {
+    if (*(int *)((long)param_1[1] + 0x58d4) == 0) {
+      FUN_008d61a8(param_1);
+    }
+    if ((((*(byte *)((long)param_1 + 0x5c) & 1) == 0) &&
+        ((*(byte *)((long)param_1 + 0x5d) & 1) != 0)) &&
+       (*(int *)(param_1 + 7) = *(int *)(param_1 + 7) + 1,
+       *(int *)((long)param_1 + 0x3c) < *(int *)(param_1 + 7))) {
+      *(undefined4 *)(param_1 + 7) = 0;
+      *(undefined *)((long)param_1 + 0x5d) = 0;
+      FUN_008d65b4(param_1);
+      FUN_008d61a8(param_1);
+    }
+    if (0 < *(int *)(param_1 + 10)) {
+      *(int *)(param_1 + 10) = *(int *)(param_1 + 10) + -1;
+      fVar1 = (float)FUN_00950cf8(0x41000000,0x3f800000,400,0,*(undefined4 *)(param_1 + 10),1);
+      fVar2 = (float)(**(code **)(**param_1 + 0x450))(*param_1,1);
+      *(float *)(param_1 + 0xb) = *(float *)(param_1 + 0xb) + fVar1 * fVar2;
+      if (*(float *)(param_1 + 0xb) < 1.0) {
+        if (*(int *)(param_1 + 10) == 0) {
+          *(undefined4 *)(param_1 + 10) = 1;
+        }
+      }
+      else {
+        *(undefined4 *)(param_1 + 9) = *(undefined4 *)((long)param_1 + 0x54);
+        if (*(int *)(param_1 + 10) == 0) {
+          *(undefined4 *)(param_1 + 0xb) = 0;
+          FUN_008d65b4(param_1);
+        }
+        else {
+          *(float *)(param_1 + 0xb) = *(float *)(param_1 + 0xb) - 1.0;
+          FUN_008d5e3c(param_1);
+        }
+      }
+    }
+  }
+  return;
+}
+
+
+########## WasPlanted @ 0x8d8c50 ##########
+
+void FUN_008d8c50(long *param_1)
+
+{
+  undefined4 uVar1;
+  ulong uVar2;
+  
+  uVar2 = FUN_0072cffc(param_1[1]);
+  if ((uVar2 & 1) == 0) {
+    uVar2 = FUN_007ae784(*param_1);
+    if ((uVar2 & 1) == 0) {
+      if (((*(int *)(*param_1 + 0xc3c) == 0x1f) ||
+          (uVar2 = FUN_00797728(*param_1), (uVar2 & 1) != 0)) &&
+         (*(int *)(*(long *)(param_1[1] + 0x498) + 0x5c) != 10)) {
+        *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 1;
+        *(undefined *)((long)param_1 + 0x5c) = 1;
+        FUN_008d61a8(param_1);
+      }
+      else {
+        *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 1;
+        *(undefined *)((long)param_1 + 0x5d) = 1;
+        uVar1 = FUN_0080cc84(*(undefined4 *)(param_1 + 9),*(undefined4 *)((long)param_1 + 0x4c));
+        *(undefined4 *)((long)param_1 + 0x3c) = uVar1;
+      }
+    }
+    else {
+      FUN_008d8bfc(param_1);
+    }
+  }
+  else {
+    FUN_008d8d4c(*(undefined8 *)(param_1[1] + 0x228),*(undefined4 *)(param_1 + 8));
+  }
+  return;
+}
+
+
+INFO  REPORT: Save succeeded for processed file: /libpvz.so (HeadlessAnalyzer)  

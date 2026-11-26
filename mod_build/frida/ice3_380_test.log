@@ -1,0 +1,278 @@
+--------- beginning of main
+07-19 13:09:51.039 17806 17806 I pvzmod  : libpvz base=0x7bc660b000  update=0x7bc6de1474  start=0x7bc6c48454
+07-19 13:09:51.039 17806 17806 I pvzmod  : hooks installed: 1
+07-19 13:09:51.042 17806 17806 I pvzmod  : crater installed: 1 (fairy base=0x7bc1c65000)
+07-19 13:09:51.042 17806 17806 I pvzmod  : mod1 coin-patch (RAM): 1
+07-19 13:09:51.042 17806 17806 I pvzmod  : fairy shop-cap patched: 1
+07-19 13:09:51.042 17806 17806 I pvzmod  : fairy pk-fix installed: 1
+07-19 13:09:51.043 17806 17806 I pvzmod  : belt-reloc applied: pvz=34/34 fairy=4/4
+07-19 13:09:51.043 17806 17806 I pvzmod  : coin-panel hide: coindraw=1
+07-19 13:09:51.043 17806 17806 I pvzmod  : seedslot v8: alloc=1 ctor=1 d9fec=1 pkupd=1 layout=1 savesz=1 draw=1 shopcap=1,1 prevclamp=1 price=1 sp=0x7bc81d01a8(35)
+07-19 13:09:51.043 17806 17806 I pvzmod  : wave-log hook @0x64a5c0: 1
+07-19 13:09:51.043 17806 17806 I pvzmod  : loadres-hook @0x852890 (reslog=0 refresh=0): 1
+07-19 13:09:51.043 17806 17806 I pvzmod  : delres-hook @0x852c00 (skip=1 log=0): 1
+07-19 13:09:51.043 17806 17806 I pvzmod  : isanim-hook @0x84df3c (scur-release): 1
+07-19 13:09:51.043 17806 17806 I pvzmod  : reanim-update-hook @0x84aec8 (pure-scur): 1
+07-19 13:09:51.043 17806 17806 I pvzmod  : nofog: site=0x7bc6c50534 orig=0x16c4218a (chua patch, mac dinh vanilla)
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=0 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=1 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=2 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=3 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=4 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=5 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=6 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=7 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=8 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCooldown slot=9 mult=0.250000
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCraterLife 144.000s -> 14400 ticks
+07-19 13:09:51.044 17806 17806 I pvzmod  : setCraterFade 72.000s -> 7200 ticks
+07-19 13:10:06.473 17806 17887 I pvzmod  : INGAME-FIRST (load)
+07-19 13:10:19.240 17806 17806 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:10:19.250 17806 17887 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:10:19.250 17806 17887 I pvzmod  : fireCob: cob=0xb400007d75c59bd0 src(r0,c0) -> px=780 py=320
+07-19 13:10:23.104 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748462602
+07-19 13:10:24.206 17806 17887 I pvzmod  : GDIAG ICE3-CANCEL id=3748462602 scur=0.74118 cur=0.74118 step=0.00706 n=scur/step=105.000 -> RE-THROW
+07-19 13:10:30.342 17806 17887 I pvzmod  : GDIAG --- THROW-END id=3748462602 scur=1.0024 fired=0 cancelled=1 (cancelled=1 => vua RE-THROW)
+07-19 13:10:30.358 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748462602
+07-19 13:10:33.796 17806 17806 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:10:33.809 17806 17887 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:10:33.809 17806 17887 I pvzmod  : fireCob: cob=0xb400007d75c5a2c0 src(r0,c0) -> px=780 py=320
+07-19 13:10:37.665 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748528138
+07-19 13:10:38.764 17806 17887 I pvzmod  : GDIAG ICE3-CANCEL id=3748528138 scur=0.74118 cur=0.74118 step=0.00706 n=scur/step=105.000 -> RE-THROW
+07-19 13:10:43.698 17806 17887 I pvzmod  : GDIAG --- THROW-END id=3748528138 scur=1.0059 fired=0 cancelled=1 (cancelled=1 => vua RE-THROW)
+07-19 13:10:43.698 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748528138
+07-19 13:10:46.087 17806 17806 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:10:46.099 17806 17887 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:10:46.099 17806 17887 I pvzmod  : fireCob: cob=0xb400007d75c59e20 src(r0,c0) -> px=780 py=320
+07-19 13:10:49.955 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748593674
+07-19 13:10:51.055 17806 17887 I pvzmod  : GDIAG ICE3-CANCEL id=3748593674 scur=0.74118 cur=0.74118 step=0.00706 n=scur/step=105.000 -> RE-THROW
+07-19 13:10:56.056 17806 17887 I pvzmod  : GDIAG --- THROW-END id=3748593674 scur=1.0024 fired=0 cancelled=1 (cancelled=1 => vua RE-THROW)
+07-19 13:10:56.073 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748593674
+07-19 13:10:58.119 17806 17806 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:10:58.123 17806 17887 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:10:58.123 17806 17887 I pvzmod  : fireCob: cob=0xb400007d75c59bd0 src(r0,c0) -> px=780 py=320
+07-19 13:11:01.979 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748659210
+07-19 13:11:03.078 17806 17887 I pvzmod  : GDIAG ICE3-CANCEL id=3748659210 scur=0.74118 cur=0.74118 step=0.00706 n=scur/step=105.000 -> RE-THROW
+07-19 13:11:09.497 17806 17887 I pvzmod  : GDIAG --- THROW-END id=3748659210 scur=1.0024 fired=0 cancelled=1 (cancelled=1 => vua RE-THROW)
+07-19 13:11:09.497 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748659210
+07-19 13:11:13.162 17806 17806 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:11:13.163 17806 17887 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:11:13.163 17806 17887 I pvzmod  : fireCob: cob=0xb400007d75c5a2c0 src(r0,c0) -> px=780 py=320
+07-19 13:11:17.017 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748724746
+07-19 13:11:18.101 17806 17887 I pvzmod  : GDIAG ICE3-CANCEL id=3748724746 scur=0.74118 cur=0.74118 step=0.00706 n=scur/step=105.000 -> RE-THROW
+07-19 13:11:23.004 17806 17887 I pvzmod  : GDIAG --- THROW-END id=3748724746 scur=1.0024 fired=0 cancelled=1 (cancelled=1 => vua RE-THROW)
+07-19 13:11:23.021 17806 17887 I pvzmod  : GDIAG +++ THROW-START id=3748724746
+07-19 13:14:30.841 17806 17806 I pvzmod  : SCRIPT run: 1 lines (level=0 spawn=0 cd=1 huge=0 rel=0)
+07-19 13:14:30.852 17806 17887 I pvzmod  : shovel: sound0x4a + FUN_638540(px=180,py=120,1,6) at (r1,c1)
+07-19 13:14:38.883 17806 17806 I pvzmod  : setNoSpawn 1
+07-19 13:14:44.719 17806 17887 I pvzmod  : shovel: sound0x4a + FUN_638540(px=180,py=120,1,6) at (r1,c1)
+07-19 13:15:46.163 17806 17806 I pvzmod  : SCRIPT run: 1 lines (level=0 spawn=0 cd=1 huge=0 rel=0)
+07-19 13:15:46.167 17806 17887 I pvzmod  : plantCard: CanPlantAt TU CHOI slot=1 (r1,c3) type=16 why=3
+07-19 13:15:53.284 17806 17806 I pvzmod  : SCRIPT run: 1 lines (level=0 spawn=0 cd=1 huge=0 rel=0)
+07-19 13:15:58.828 17806 17806 I pvzmod  : SCRIPT run: 1 lines (level=0 spawn=0 cd=1 huge=0 rel=0)
+07-19 13:16:27.855 17806 17806 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:16:29.910 17806 17887 I pvzmod  : shovel: sound0x4a + FUN_638540(px=180,py=290,1,6) at (r3,c1)
+07-19 13:16:40.036 17806 17806 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:16:42.118 17806 17887 I pvzmod  : shovel: sound0x4a + FUN_638540(px=180,py=290,1,6) at (r3,c1)
+07-19 13:18:28.032 19738 19738 I pvzmod  : libpvz base=0x7bc3a1b000  update=0x7bc41f1474  start=0x7bc4058454
+07-19 13:18:28.032 19738 19738 I pvzmod  : hooks installed: 1
+07-19 13:18:28.035 19738 19738 I pvzmod  : crater installed: 1 (fairy base=0x7bc1016000)
+07-19 13:18:28.035 19738 19738 I pvzmod  : mod1 coin-patch (RAM): 1
+07-19 13:18:28.035 19738 19738 I pvzmod  : fairy shop-cap patched: 1
+07-19 13:18:28.035 19738 19738 I pvzmod  : fairy pk-fix installed: 1
+07-19 13:18:28.036 19738 19738 I pvzmod  : belt-reloc applied: pvz=34/34 fairy=4/4
+07-19 13:18:28.036 19738 19738 I pvzmod  : coin-panel hide: coindraw=1
+07-19 13:18:28.036 19738 19738 I pvzmod  : seedslot v8: alloc=1 ctor=1 d9fec=1 pkupd=1 layout=1 savesz=1 draw=1 shopcap=1,1 prevclamp=1 price=1 sp=0x7bc55e01a8(35)
+07-19 13:18:28.036 19738 19738 I pvzmod  : wave-log hook @0x64a5c0: 1
+07-19 13:18:28.036 19738 19738 I pvzmod  : loadres-hook @0x852890 (reslog=0 refresh=0): 1
+07-19 13:18:28.036 19738 19738 I pvzmod  : delres-hook @0x852c00 (skip=1 log=0): 1
+07-19 13:18:28.036 19738 19738 I pvzmod  : isanim-hook @0x84df3c (scur-release): 1
+07-19 13:18:28.036 19738 19738 I pvzmod  : reanim-update-hook @0x84aec8 (pure-scur): 1
+07-19 13:18:28.036 19738 19738 I pvzmod  : nofog: site=0x7bc4060534 orig=0x1742a58a (chua patch, mac dinh vanilla)
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=0 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=1 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=2 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=3 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=4 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=5 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=6 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=7 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=8 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCooldown slot=9 mult=0.250000
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCraterLife 144.000s -> 14400 ticks
+07-19 13:18:28.037 19738 19738 I pvzmod  : setCraterFade 72.000s -> 7200 ticks
+07-19 13:19:01.252 19738 19837 I pvzmod  : INGAME-FIRST (load)
+07-19 13:19:16.764 19738 19738 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:19:16.770 19738 19837 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:19:16.770 19738 19837 I pvzmod  : fireCob: cob=0xb400007d75c78860 src(r0,c0) -> px=780 py=320
+07-19 13:19:31.822 19738 19738 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:19:31.825 19738 19837 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:19:31.825 19738 19837 I pvzmod  : fireCob: cob=0xb400007d75c77830 src(r0,c0) -> px=780 py=320
+07-19 13:19:46.264 19738 19738 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:19:46.277 19738 19837 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:19:46.277 19738 19837 I pvzmod  : fireCob: cob=0xb400007d75c73770 src(r0,c0) -> px=780 py=320
+07-19 13:19:59.355 19738 19738 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:19:59.360 19738 19837 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:19:59.360 19738 19837 I pvzmod  : fireCob: cob=0xb400007d75c78860 src(r0,c0) -> px=780 py=320
+07-19 13:26:31.006 22106 22106 I pvzmod  : libpvz base=0x7bc624b000  update=0x7bc6a21474  start=0x7bc6888454
+07-19 13:26:31.006 22106 22106 I pvzmod  : hooks installed: 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : crater installed: 1 (fairy base=0x7bc1a37000)
+07-19 13:26:31.009 22106 22106 I pvzmod  : mod1 coin-patch (RAM): 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : fairy shop-cap patched: 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : fairy pk-fix installed: 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : belt-reloc applied: pvz=34/34 fairy=4/4
+07-19 13:26:31.009 22106 22106 I pvzmod  : coin-panel hide: coindraw=1
+07-19 13:26:31.009 22106 22106 I pvzmod  : seedslot v8: alloc=1 ctor=1 d9fec=1 pkupd=1 layout=1 savesz=1 draw=1 shopcap=1,1 prevclamp=1 price=1 sp=0x7bc7e101a8(35)
+07-19 13:26:31.009 22106 22106 I pvzmod  : wave-log hook @0x64a5c0: 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : loadres-hook @0x852890 (reslog=0 refresh=0): 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : delres-hook @0x852c00 (skip=1 log=0): 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : isanim-hook @0x84df3c (scur-release): 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : reanim-update-hook @0x84aec8 (pure-scur): 1
+07-19 13:26:31.009 22106 22106 I pvzmod  : nofog: site=0x7bc6890534 orig=0x16ca698a (chua patch, mac dinh vanilla)
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=0 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=1 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=2 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=3 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=4 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=5 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=6 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=7 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=8 mult=0.250000
+07-19 13:26:31.010 22106 22106 I pvzmod  : setCooldown slot=9 mult=0.250000
+07-19 13:26:31.011 22106 22106 I pvzmod  : setCraterLife 144.000s -> 14400 ticks
+07-19 13:26:31.011 22106 22106 I pvzmod  : setCraterFade 72.000s -> 7200 ticks
+07-19 13:26:45.881 22106 22263 I pvzmod  : INGAME-FIRST (load)
+07-19 13:27:16.191 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:27:16.194 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:27:16.194 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:27:24.477 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:27:24.484 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:27:24.484 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:27:32.774 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:27:32.788 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:27:32.788 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:27:41.263 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:27:41.277 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:27:41.277 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c61b00 src(r0,c0) -> px=780 py=320
+07-19 13:27:49.467 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:27:49.482 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:27:49.482 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c61d50 src(r0,c0) -> px=780 py=320
+07-19 13:27:59.624 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:27:59.638 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:27:59.638 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:28:13.506 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:28:13.514 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:28:13.514 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:28:27.091 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:28:27.106 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:28:27.106 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:28:40.290 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:28:40.306 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:28:40.306 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:28:53.848 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:28:53.860 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:28:53.860 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:29:07.665 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:29:07.677 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:29:07.678 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:29:20.173 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:29:20.186 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:29:20.186 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:29:33.889 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:29:33.894 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:29:33.894 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:29:46.747 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:29:46.753 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:29:46.753 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:29:59.463 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:29:59.478 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:29:59.478 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:30:12.688 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:30:12.702 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:30:12.702 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:30:26.630 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:30:26.642 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:30:26.642 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:30:41.180 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:30:41.186 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:30:41.186 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:30:57.132 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:30:57.145 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:30:57.145 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:31:09.831 22106 22106 I pvzmod  : SCRIPT run: 2 lines (level=0 spawn=0 cd=1 huge=0 rel=1)
+07-19 13:31:09.837 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:31:09.837 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:31:38.716 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:31:38.720 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:31:38.720 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:31:38.720 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:31:38.720 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:31:54.826 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:31:54.838 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:31:54.838 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:31:54.838 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:31:54.838 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c61b00 src(r0,c0) -> px=780 py=320
+07-19 13:32:09.676 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:32:09.690 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:32:09.690 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c61d50 src(r0,c0) -> px=780 py=320
+07-19 13:32:09.690 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:32:09.690 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5ecc0 src(r0,c0) -> px=780 py=320
+07-19 13:32:24.259 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:32:24.267 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:32:24.267 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:32:24.267 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:32:24.267 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:32:50.834 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:32:50.834 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:32:50.834 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:32:50.834 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:32:50.834 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c61b00 src(r0,c0) -> px=780 py=320
+07-19 13:33:00.407 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:33:00.424 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:33:00.424 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c63b60 src(r0,c0) -> px=780 py=320
+07-19 13:33:00.424 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:33:00.424 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5d350 src(r0,c0) -> px=780 py=320
+07-19 13:33:15.274 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:33:15.281 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:33:15.281 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c61d50 src(r0,c0) -> px=780 py=320
+07-19 13:33:15.281 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:33:15.281 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5ecc0 src(r0,c0) -> px=780 py=320
+07-19 13:33:27.164 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:33:27.171 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:33:27.171 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c5dc90 src(r0,c0) -> px=780 py=320
+07-19 13:33:27.171 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:33:27.171 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c61b00 src(r0,c0) -> px=780 py=320
+07-19 13:35:51.998 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:35:51.998 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6bf30 src(r0,c0) -> px=780 py=320
+07-19 13:35:51.998 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:35:51.998 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6c620 src(r0,c0) -> px=780 py=320
+07-19 13:35:57.500 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:35:57.514 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:35:57.514 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6f210 src(r0,c0) -> px=780 py=320
+07-19 13:35:57.514 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:35:57.514 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c73520 src(r0,c0) -> px=780 py=320
+07-19 13:36:03.537 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:36:03.547 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:36:03.547 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6fda0 src(r0,c0) -> px=780 py=320
+07-19 13:36:03.547 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:36:03.547 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6dd40 src(r0,c0) -> px=780 py=320
+07-19 13:36:16.378 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:36:16.383 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:36:16.383 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c722a0 src(r0,c0) -> px=780 py=320
+07-19 13:36:16.383 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:36:16.383 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6c180 src(r0,c0) -> px=780 py=320
+07-19 13:36:41.143 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:36:41.155 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:36:41.155 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6f210 src(r0,c0) -> px=780 py=320
+07-19 13:36:41.155 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:36:41.155 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c73520 src(r0,c0) -> px=780 py=320
+07-19 13:36:55.335 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:36:55.344 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:36:55.344 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c71270 src(r0,c0) -> px=780 py=320
+07-19 13:36:55.344 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:36:55.344 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6efc0 src(r0,c0) -> px=780 py=320
+07-19 13:37:13.764 22106 22106 I pvzmod  : SCRIPT run: 3 lines (level=0 spawn=0 cd=2 huge=0 rel=1)
+07-19 13:37:13.773 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:37:13.773 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c722a0 src(r0,c0) -> px=780 py=320
+07-19 13:37:13.773 22106 22263 I pvzmod  : fireCob(frac): col=8.50 (r3) -> px=780 py=320
+07-19 13:37:13.773 22106 22263 I pvzmod  : fireCob: cob=0xb400007d75c6c180 src(r0,c0) -> px=780 py=320

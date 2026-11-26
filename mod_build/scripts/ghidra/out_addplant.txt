@@ -1,0 +1,119 @@
+INFO  Using log config file: jar:file:/D:/PvZ/tools/ghidra/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\7\AppData\Roaming\ghidra\ghidra_11.1.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\7\AppData\Roaming\ghidra\ghidra_11.1.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'ghidra.GhidraClassLoader' from 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. Already found at 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. (ClassSearcher)  
+INFO  Ignoring class 'generic.jar.GClassLoader' from 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. Already found at 'D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Framework\Utility\lib\Utility.jar'. (ClassSearcher)  
+INFO  Class search complete (731 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (1610 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (17 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\PvZ\mod_build\scripts\ghidra
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Python\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-agent-frida\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-agent-dbgmodel-traceloader\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\PvZ\tools\ghidra\ghidra_11.1.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\PvZ\tools\ghidra\proj\pvz (HeadlessAnalyzer)  
+INFO  Opening project: D:\PvZ\tools\ghidra\proj\pvz (HeadlessProject)  
+INFO  REPORT: Processing project file: /libpvz.so (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\PvZ\mod_build\scripts\ghidra\dec_addplant.py (HeadlessAnalyzer)  
+########## AddPlant_631878 @ 0x731878 (func 00731878) ##########
+
+undefined8 FUN_00731878(long param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  undefined8 uVar4;
+  int local_38;
+  
+  uVar4 = FUN_00731460(param_1,param_2,param_3,param_4,param_5);
+  FUN_0073168c(param_1,param_2,param_3,uVar4);
+  FUN_007647ac(*(undefined8 *)(param_1 + 0x498),uVar4);
+  iVar2 = FUN_00731b10(param_1,1);
+  iVar3 = FUN_00731b10(param_1,9);
+  if (*(int *)(param_1 + 0x5b04) < iVar2 + iVar3) {
+    *(int *)(param_1 + 0x5b04) = iVar2 + iVar3;
+  }
+  local_38 = param_4;
+  if (param_4 == 0x30) {
+    local_38 = param_5;
+  }
+  if (((((local_38 == 0) || (local_38 == 5)) || (local_38 == 7)) ||
+      ((local_38 == 0x12 || (local_38 == 0x1c)))) || (local_38 == 0x28)) {
+    *(undefined *)(param_1 + 0x5b3c) = 1;
+  }
+  if (((local_38 == 0x20) || (local_38 == 0x22)) || ((local_38 == 0x27 || (local_38 == 0x2c)))) {
+    *(undefined *)(param_1 + 0x5b3d) = 1;
+  }
+  bVar1 = true;
+  if ((((((local_38 != 8) && (bVar1 = true, local_38 != 9)) && (bVar1 = true, local_38 != 10)) &&
+       ((bVar1 = true, local_38 != 0xc && (bVar1 = true, local_38 != 0xd)))) &&
+      ((bVar1 = true, local_38 != 0xe &&
+       ((bVar1 = true, local_38 != 0xf && (bVar1 = true, local_38 != 0x1f)))))) &&
+     (bVar1 = true, local_38 != 0x18)) {
+    bVar1 = local_38 == 0x2a;
+  }
+  if ((local_38 != 0x23) && (!bVar1)) {
+    *(undefined *)(param_1 + 0x5b48) = 0;
+  }
+  if (bVar1) {
+    *(undefined *)(param_1 + 0x5b49) = 1;
+  }
+  return uVar4;
+}
+
+
+########## getPlantById_63484c @ 0x73484c (func 0073484c) ##########
+
+undefined8 FUN_0073484c(long *param_1,uint param_2)
+
+{
+  undefined8 *puVar1;
+  undefined8 local_8;
+  
+  if (param_2 == 0) {
+    local_8 = 0;
+  }
+  else if ((param_2 & 0xffff) < *(uint *)((long)param_1 + 0xc)) {
+    puVar1 = (undefined8 *)(*param_1 + (ulong)(param_2 & 0xffff) * 0x10);
+    if (*(uint *)(puVar1 + 1) == param_2) {
+      local_8 = *puVar1;
+    }
+    else {
+      local_8 = 0;
+    }
+  }
+  else {
+    local_8 = 0;
+  }
+  return local_8;
+}
+
+
+INFO  REPORT: Save succeeded for processed file: /libpvz.so (HeadlessAnalyzer)  

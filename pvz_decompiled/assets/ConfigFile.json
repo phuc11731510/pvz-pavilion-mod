@@ -1,0 +1,1667 @@
+{
+
+  "Global_property": [
+
+    {
+
+      "ConfigVersion": 1,
+
+      "coins": 200,
+
+      "DelayInSeconds": 120,
+
+      "png": "https://static-www.ecs.popcap.com/mobile_interstitials/Hit_Point/PvZ_Debug/BJS_SignPost_GPIconV1.png",
+
+      "url": "https://smarturl.it/BJStarsIOS",
+
+      "STORE_ITEM_PLANT_GATLINGPEA": 500,
+
+      "STORE_ITEM_PLANT_TWINSUNFLOWER": 500,
+
+      "STORE_ITEM_PLANT_GLOOMSHROOM": 750,
+
+      "STORE_ITEM_PLANT_CATTAIL": 1000,
+
+      "STORE_ITEM_PLANT_WINTERMELON": 1000,
+      "STORE_ITEM_PLANT_GOLD_MAGNET": 300,
+      "STORE_ITEM_PLANT_SPIKEROCK": 750,
+      "STORE_ITEM_PLANT_COBCANNON": 2000,
+      "STORE_ITEM_PLANT_IMITATER": 3000,
+      "STORE_ITEM_BONUS_LAWN_MOWER": 200,
+      "STORE_ITEM_POTTED_MARIGOLD_1": 250,
+      "STORE_ITEM_POTTED_MARIGOLD_2": 250,
+      "STORE_ITEM_POTTED_MARIGOLD_3": 250,
+      "STORE_ITEM_PACKET_UPGRADE": 75,
+      "STORE_ITEM_POOL_CLEANER": 100,
+      "STORE_ITEM_ROOF_CLEANER": 300,
+      "STORE_ITEM_RAKE": 20,
+      "STORE_ITEM_FIRSTAID": 200,
+
+      "STORE_ITEM_GOLD_WATERINGCAN": 1000,
+
+      "STORE_ITEM_FERTILIZER": 75,
+
+      "STORE_ITEM_BUG_SPRAY": 100,
+
+      "STORE_ITEM_PHONOGRAPH": 1500,
+
+      "STORE_ITEM_GARDENING_GLOVE": 100,
+
+      "STORE_ITEM_MUSHROOM_GARDEN": 3000,
+
+      "STORE_ITEM_WHEEL_BARROW": 20,
+
+      "STORE_ITEM_STINKY_THE_SNAIL": 300,
+
+      "STORE_ITEM_AQUARIUM_GARDEN": 3000,
+
+      "STORE_ITEM_CHOCOLATE": 0,
+
+      "STORE_ITEM_POTTED_RANDOM": 750,
+
+      "STORE_ITEM_MINI_1_ZOMBOTONY": 1000,
+
+      "STORE_ITEM_MINI_2": 5000,
+
+      "STORE_ITEM_MINI_3": 5000,
+
+      "STORE_ITEM_MINI_4": 5000,
+
+      "STORE_ITEM_MINI_5": 5000,
+
+      "STORE_ITEM_MINI_6": 5000,
+
+      "STORE_ITEM_I_ZOMBIE": 15000,
+
+      "STORE_ITEM_VASEBREAKER": 15000,
+
+      "STORE_ITEM_MYSTERY_SPROUT_BRONZE": 1500,
+
+      "STORE_ITEM_MYSTERY_SPROUT_SILVER": 3000,
+
+      "STORE_ITEM_MYSTERY_SPROUT_GOLD": 5000,
+
+      "STORE_ITEM_BACON": 5,
+
+      "STORE_ITEM_PREMIUM_BACON": 50,
+
+      "STORE_ITEM_LASTSTAND": 10000,
+
+      "STORE_ITEM_MALLET_1": 300,
+
+      "STORE_ITEM_MALLET_2": 500,
+
+      "STORE_ITEM_MALLET_3": 700,
+
+      "STORE_ITEM_MALLET_SINGLE": 100,
+
+      "STORE_ITEM_PACKET_UPGRADE_2": 500,
+
+      "STORE_ITEM_PACKET_UPGRADE_3": 2000,
+
+      "STORE_ITEM_BONUS_LAWN_MOWER_UPGRADE": 500,
+
+      "MAX_SPAWN_AD_RAKES": 1,
+
+      "STORE_BONUS_BUG_SPRAY": 1,
+
+      "STORE_BONUS_RAKE": 1,
+
+      "STORE_BONUS_FERTILIZER": 1,
+
+      "ZEN_GARDEN_BONUS_FERTILIZER": 1,
+
+      "ZEN_GARDEN_BONUS_BUG_SPRAY": 1,
+
+      "ZEN_GARDEN_BONUS_CHOCOLATE": 1,
+
+      "GAME_POTTED_PLANT_ROLL_ZENGARDEN": 0,
+
+      "GAME_POTTED_PLANT_ROLL_ADVENTURE": 24,
+
+      "GAME_POTTED_PLANT_ROLL_SURVIVAL": 3,
+
+      "GAME_POTTED_PLANT_ROLL_DEFAULT": 12,
+
+      "GAME_CHOCOLATE_ROLL_ZENGARDEN": 0,
+
+      "GAME_CHOCOLATE_ROLL_ADVENTURE": 72,
+
+      "GAME_CHOCOLATE_ROLL_SURVIVAL": 9,
+
+      "GAME_CHOCOLATE_ROLL_DEFAULT": 36,
+
+      "GAME_DIAMOND_ROLL": 14,
+
+      "GAME_GOLD_ROLL": 250,
+
+      "GAME_SILVER_ROLL": 2500,
+
+      "ENDLESS_MINSUN_CHANCE": 5,
+
+      "ENDLESS_STANDARDSUN_CHANCE": 15,
+
+      "RAKE_AD_DISAPPEAR_TIME": 2000,
+
+      "RAKE_AD_FALL_SPEED": 0.9,
+
+      "ENABLE_GET_COINS_BUTTON": false
+
+    }
+
+    ],
+"Mini_Game": {
+	"Items": [
+		{
+			"Name": "ZOMBIQUARIUM",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+      {
+        "Name": "RAINING_SEEDS",
+        "Price": 1350,
+        "Orig_Price": 1500,
+        "Free_Limit": 0,
+        "Tag": "[SALE]"
+      },
+		{
+			"Name": "COLUMN",
+			"Price": 1200,
+			"Orig_Price": 1500,
+			"Free_Limit": 0,
+			"Tag": "[SALE]"
+		},
+		{
+			"Name": "SLOT_MACHINE",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+		{
+			"Name": "BEGHOULED",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+		{
+			"Name": "PORTAL_COMBAT",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+		{
+			"Name": "WALLNUT_BOWLING_2",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+		{
+			"Name": "SEEING_STARS",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+		{
+			"Name": "BOBSLED_BONANZA",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+		{
+			"Name": "INVISIGHOUL",
+			"Price": 1080,
+			"Orig_Price": 1200,
+			"Free_Limit": 0,
+			"Tag": "[SALE]"
+		},
+      {
+        "Name": "LAST_STAND",
+        "Price": 1500,
+        "Orig_Price": 1500,
+        "Free_Limit": 0,
+        "Tag": "[HOT_PICK]"
+      },
+		{
+			"Name": "WAR_AND_PEAS_2",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+      {
+        "Name": "BEGHOULED_TWIST",
+        "Price": 1000,
+        "Orig_Price": 1000,
+        "Free_Limit": 0,
+        "Tag": "[POPULAR]"
+      },
+		{
+			"Name": "POGO_PARTY",
+			"Price": 1000,
+			"Orig_Price": 1000,
+			"Free_Limit": 0,
+			"Tag": ""
+		},
+		{
+			"Name": "SPEED",
+			"Price": 2000,
+			"Orig_Price": 2000,
+			"Free_Limit": 0,
+			"Tag": "[HOT_PICK]"
+		}
+	]
+},
+  "Bonus_Game": [
+    {
+      "Bonus_game_enabled": false,
+      "Level_to_activate": 6,
+      "Maxgames_allowed_perday": 4,
+      "ResetTime": 1506054600,
+      "Bonus_Game_Popup_Frequency": 3,
+      "No_Of_Free_Bonus_Games_Perday": 1,
+
+      "Free_Bonus_Game_FTUE_Enabled":true,
+
+      "Free_Bonus_Game_Reset_Time_InHrs":10,
+
+      "Games_Sequence": [
+
+        {
+
+          "StartLevel": 6,
+
+          "EndLevel": 12,
+
+          "Sequence": [
+
+            106,
+
+            17
+
+          ]
+
+        },
+
+        {
+
+          "StartLevel": 13,
+
+          "EndLevel": 15,
+
+          "Sequence": [
+
+            106,
+
+            60,
+
+            106,
+
+            17
+
+          ]
+
+        },
+
+        {
+
+          "StartLevel": 16,
+
+          "EndLevel": 25,
+
+          "Sequence": [
+
+            30,
+
+            60,
+
+            106,
+
+            30,
+
+            17,
+
+            106
+
+          ]
+
+        },
+
+        {
+
+          "StartLevel": 26,
+
+          "EndLevel": 38,
+
+          "Sequence": [
+
+            29,
+
+            106,
+
+            30,
+
+            29,
+
+            60,
+
+            30,
+
+            25,
+
+            106,
+
+            30
+
+          ]
+
+        },
+
+        {
+
+          "StartLevel": 39,
+
+          "EndLevel": 50,
+
+          "Sequence": [
+
+            20,
+
+            106,
+
+            30,
+
+            60,
+
+            22,
+
+            30,
+
+            20,
+
+            106,
+
+            30,
+
+            22,
+
+            106,
+
+            30
+
+          ]
+
+        },
+
+        {
+
+          "StartLevel": 51,
+
+          "EndLevel": 9999,
+
+          "Sequence": [
+
+            30,
+
+            20,
+
+            21,
+
+            30,
+
+            60,
+
+            22,
+
+            30,
+
+            20,
+
+            27,
+
+            30,
+
+            106,
+
+            22,
+
+            30
+
+          ]
+
+        }
+
+      ]
+
+    }
+
+  ],
+
+  "Force_Update": {
+
+    "Latest_version": "226922",
+
+    "Update_type": "Recommended"
+
+  },
+
+  "NotificationsGameObjects": [
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Adventure"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "1/1",
+
+            "maxLevel": "2/2",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Zombies are attacking your lawn! Come back and defend it!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Few more games left to unlock our madcap mini-games and puzzles! Play now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Man, these Zombies just keep a-comin'! Play now to defend your lawn!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "The Zombies think you're scared! Show 'em you've got what it takes!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Adventure"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "2/3",
+
+            "maxLevel": "4/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Did you know there are more ways to play PvZ? Come back and try them out!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Crazy Dave suggests you try out the mini-games!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Your Plants need you! Come back and help them defend the lawn!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "Zombies think you're scared! Show 'em you've got what it takes!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Adventure"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "5/1",
+
+            "maxLevel": "5/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "You are so close to finishing the adventure! Come back now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "You've almost reached Dr. Zomboss! Come back and defeat him!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Plants can't defeat Dr. Zomboss without you! Come back now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "The Zombies say you can't beat Dr. Zomboss! Prove ‘em wrong!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Adventure"
+
+        }
+
+      ],
+
+      "iteration": "2",
+
+            "minLevel": "1/1",
+
+            "maxLevel": "5/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Did you know there are more ways to play PvZ? Come back and try them out!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Zen Garden will give you all the coins you need to unlock mini-games & puzzles",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Water plants, collect coins and unlock mini-games! Head to Zen Garden now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "Sow plants and reap coins! Get your hands dirty in Zen Garden and unlock mini-games!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "MiniGame"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "1/1",
+
+            "maxLevel": "2/2",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Zombies are attacking your lawn! Come back and defend it!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Few more games left to unlock our madcap mini-games and puzzles! Play now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Man, these Zombies just keep a-comin'! Play now to defend your lawn!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "The Zombies think you're scared! Show 'em you've got what it takes!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "MiniGame"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "2/3",
+
+            "maxLevel": "4/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Did you know there are more ways to play PvZ? Come back and try them out!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Crazy Dave suggests you try out the mini-games!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Your Plants need you! Come back and help them defend the lawn!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "Zombies think you're scared! Show 'em you've got what it takes!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "MiniGame"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "5/1",
+
+            "maxLevel": "5/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "You are so close to finishing the adventure! Come back now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "You've almost reached Dr. Zomboss! Come back and defeat him!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Plants can't defeat Dr. Zomboss without you! Come back now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "The Zombies say you can't beat Dr. Zomboss! Prove ‘em wrong!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "MiniGame"
+
+        }
+
+      ],
+
+      "iteration": "2",
+
+            "minLevel": "1/1",
+
+            "maxLevel": "5/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Did you know there are more ways to play PvZ? Come back and try them out!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Zen Garden will give you all the coins you need to unlock mini-games & puzzles",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Water plants, collect coins and unlock mini-games! Head to Zen Garden now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "Sow plants and reap coins! Get your hands dirty in Zen Garden and unlock mini-games!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Survival"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "1/1",
+
+            "maxLevel": "2/2",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Zombies are attacking your lawn! Come back and defend it!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Few more games left to unlock our madcap mini-games and puzzles! Play now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Man, these Zombies just keep a-comin'! Play now to defend your lawn!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "The Zombies think you're scared! Show 'em you've got what it takes!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Survival"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "2/3",
+
+            "maxLevel": "4/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Did you know there are more ways to play PvZ? Come back and try them out!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Crazy Dave suggests you try out the mini-games!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Your Plants need you! Come back and help them defend the lawn!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "Zombies think you're scared! Show 'em you've got what it takes!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Survival"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "5/1",
+
+            "maxLevel": "5/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "You are so close to finishing the adventure! Come back now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "You've almost reached Dr. Zomboss! Come back and defeat him!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Plants can't defeat Dr. Zomboss without you! Come back now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "The Zombies say you can't beat Dr. Zomboss! Prove ‘em wrong!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Survival"
+
+        }
+
+      ],
+
+      "iteration": "2",
+
+            "minLevel": "1/1",
+
+            "maxLevel": "5/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Did you know there are more ways to play PvZ? Come back and try them out!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Zen Garden will give you all the coins you need to unlock mini-games & puzzles",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Water plants, collect coins and unlock mini-games! Head to Zen Garden now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "Sow plants and reap coins! Get your hands dirty in Zen Garden and unlock mini-games!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Puzzle"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "1/1",
+
+            "maxLevel": "2/2",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Zombies are attacking your lawn! Come back and defend it!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Few more games left to unlock our madcap mini-games and puzzles! Play now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Man, these Zombies just keep a-comin'! Play now to defend your lawn!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "The Zombies think you're scared! Show 'em you've got what it takes!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Puzzle"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "2/3",
+
+            "maxLevel": "4/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Did you know there are more ways to play PvZ? Come back and try them out!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Crazy Dave suggests you try out the mini-games!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Your Plants need you! Come back and help them defend the lawn!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "Zombies think you're scared! Show 'em you've got what it takes!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Puzzle"
+
+        }
+
+      ],
+
+      "iteration": "1",
+
+            "minLevel": "5/1",
+
+            "maxLevel": "5/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "You are so close to finishing the adventure! Come back now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "You've almost reached Dr. Zomboss! Come back and defeat him!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Plants can't defeat Dr. Zomboss without you! Come back now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "The Zombies say you can't beat Dr. Zomboss! Prove ‘em wrong!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "GameMode": [
+
+        {
+
+          "mode": "Puzzle"
+
+        }
+
+      ],
+
+      "iteration": "2",
+
+            "minLevel": "1/1",
+
+            "maxLevel": "5/10",
+
+      "weight": "3",
+
+      "Data": [
+
+        {
+
+          "delayInSeconds": "86400",
+
+          "message": "Did you know there are more ways to play PvZ? Come back and try them out!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "172800",
+
+          "message": "Zen Garden will give you all the coins you need to unlock mini-games & puzzles",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "259200",
+
+          "message": "Water plants, collect coins and unlock mini-games! Head to Zen Garden now!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        },
+
+        {
+
+          "delayInSeconds": "604800",
+
+          "message": "Sow plants and reap coins! Get your hands dirty in Zen Garden and unlock mini-games!",
+
+          "rewardType": "-1",
+
+          "reward": "0"
+
+        }
+
+      ]
+
+    }
+
+  ],
+
+  "SponsoredSeedSlotNode": {
+
+    "EnableSponsoredSeedSlot": true,
+
+    "Enable8thSlotFTUE": true,
+
+    "AdventureSlotAdExclusionList": [],
+
+    "MinigameSlotAdExclusionList": []
+
+  },
+	"KillSwitches": {
+		"KillDraper": false,
+		"KillRewardVideo": false,
+		"KillAdTelemetry": false,
+		"KillCCPA": false,
+		"KillUnifiedAdTelemetry": false,
+		"KillIronSource": false        
+	 },
+   "DraperConfig": {
+	  "SessionStart": "Session_Start_IronSource",
+	  "PreLevel": "Pre_Level_IronSource",
+	  "PostLevel": "Post_Level_IronSource"
+   }
+}

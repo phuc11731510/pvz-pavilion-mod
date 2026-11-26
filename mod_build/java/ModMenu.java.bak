@@ -1,0 +1,656 @@
+package com.fairy.free.pvzmod;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.content.Context;
+import android.content.SharedPreferences;
+import android.content.res.Configuration;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.Color;
+import android.graphics.Typeface;
+import android.graphics.drawable.BitmapDrawable;
+import android.os.Handler;
+import android.os.Looper;
+import android.text.InputType;
+import android.util.Base64;
+import android.view.Gravity;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.inputmethod.EditorInfo;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import java.io.BufferedReader;
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileReader;
+import java.io.FileWriter;
+import java.util.Locale;
+
+/**
+ * Independent floating menu for the cooldown / crater mod. A draggable royal
+ * icon button opens a tabbed dialog:
+ *   - "Cooldown" tab : 10 per-slot cooldown multipliers.
+ *   - "Crater"   tab : crater lifetime + fade (seconds).
+ * Config file: <externalFilesDir>/userdata/cooldown.txt (auto-created with
+ * defaults on first run). Lines:
+ *   "Slot N: <mult>"        (N = 1..10)
+ *   "CraterLifetime: <s>"   / "CraterFade: <s>"
+ * Comment (#) and blank lines are ignored.
+ */
+public class ModMenu {
+    private static final int SLOTS = 10;
+    private static boolean sInit = false;
+    private static File sCfgFile;
+    private static EditText[] sFields;
+    private static EditText sLifeField, sFadeField;
+    private static Button sBtn;            // the floating icon button
+
+    public static void init(final Activity act) {
+        if (sInit) return;
+        sInit = true;
+        try {
+            sCfgFile = new File(act.getExternalFilesDir(null), "userdata/cooldown.txt");
+        } catch (Throwable t) {
+            sCfgFile = new File("/storage/emulated/0/Android/data/com.fairy.free/files/userdata/cooldown.txt");
+        }
+        try { Native.nativeInit(); } catch (Throwable t) {}
+        ensureConfigFile();             // Feature 3: create defaults if missing
+        loadFromFile();                 // apply cooldown.txt into RAM at startup
+
+        // Defer button creation so the game's content view exists.
+        new Handler(Looper.getMainLooper()).postDelayed(new Runnable() {
+            public void run() { tryCreateButton(act, 0); }
+        }, 3000);
+    }
+
+    // ------------------------------------------------------------------ theme
+
+    private static boolean isDark(Activity act) {
+        try {
+            int f = act.getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
+            return f == Configuration.UI_MODE_NIGHT_YES;
+        } catch (Throwable t) { return false; }
+    }
+
+    // Palette resolved per-open so it always matches the phone's current theme.
+    private static int cAccent, cTabInactive, cTabActiveText, cSecondary, cText;
+
+    private static void resolvePalette(boolean dark) {
+        if (dark) {
+            cAccent        = 0xFF8AB4F8;
+            cTabInactive   = 0xFF3C4043;
+            cTabActiveText = 0xFF202124;
+            cSecondary     = 0xFF9AA0A6;
+            cText          = 0xFFE8EAED;
+        } else {
+            cAccent        = 0xFF1A73E8;
+            cTabInactive   = 0xFFE8EAED;
+            cTabActiveText = 0xFFFFFFFF;
+            cSecondary     = 0xFF5F6368;
+            cText          = 0xFF202124;
+        }
+    }
+
+    // ------------------------------------------------------------------ button
+
+    private static BitmapDrawable loadIcon(Activity act) {
+        try {
+            byte[] raw = Base64.decode(RoyalIcon.DATA, Base64.DEFAULT);
+            Bitmap bmp = BitmapFactory.decodeByteArray(raw, 0, raw.length);
+            if (bmp == null) return null;
+            return new BitmapDrawable(act.getResources(), bmp);
+        } catch (Throwable t) { return null; }
+    }
+
+    private static void tryCreateButton(final Activity act, final int attempt) {
+        try {
+            View content = act.findViewById(android.R.id.content);
+            if (content instanceof ViewGroup) {
+                createButton(act, (ViewGroup) content);
+                return;
+            }
+        } catch (Throwable t) {}
+        if (attempt < 10) {
+            new Handler(Looper.getMainLooper()).postDelayed(new Runnable() {
+                public void run() { tryCreateButton(act, attempt + 1); }
+            }, 1500);
+        }
+    }
+
+    private static void createButton(final Activity act, ViewGroup content) {
+        final Button btn = new Button(act);
+        sBtn = btn;
+        FrameLayout.LayoutParams lp;
+        BitmapDrawable icon = loadIcon(act);
+        if (icon != null) {
+            // Royal-symbol icon button (transparent, circular badge).
+            btn.setText("");
+            btn.setPadding(0, 0, 0, 0);
+            btn.setBackground(icon);
+            lp = new FrameLayout.LayoutParams(dp(act, 34), dp(act, 34));
+        } else {
+            // Fallback: text button.
+            btn.setText("CD");
+            btn.setTextColor(Color.WHITE);
+            btn.setBackgroundColor(0xCC1565C0);
+            btn.setPadding(dp(act, 14), dp(act, 6), dp(act, 14), dp(act, 6));
+            lp = new FrameLayout.LayoutParams(
+                    FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT);
+        }
+        lp.gravity = Gravity.TOP | Gravity.LEFT;
+        lp.leftMargin = dp(act, 20);
+        lp.topMargin = dp(act, 120);
+
+        btn.setOnTouchListener(new View.OnTouchListener() {
+            float downX, downY; int startLeft, startTop; long downTime; boolean moved;
+            public boolean onTouch(View v, MotionEvent e) {
+                FrameLayout.LayoutParams p = (FrameLayout.LayoutParams) v.getLayoutParams();
+                switch (e.getActionMasked()) {
+                    case MotionEvent.ACTION_DOWN:
+                        downX = e.getRawX(); downY = e.getRawY();
+                        startLeft = p.leftMargin; startTop = p.topMargin;
+                        downTime = System.currentTimeMillis(); moved = false;
+                        return true;
+                    case MotionEvent.ACTION_MOVE:
+                        int nx = startLeft + (int) (e.getRawX() - downX);
+                        int ny = startTop + (int) (e.getRawY() - downY);
+                        if (Math.abs(e.getRawX() - downX) > 12 || Math.abs(e.getRawY() - downY) > 12) moved = true;
+                        p.leftMargin = nx; p.topMargin = ny; v.setLayoutParams(p);
+                        return true;
+                    case MotionEvent.ACTION_UP:
+                        if (!moved && System.currentTimeMillis() - downTime < 500) showDialog(act);
+                        return true;
+                }
+                return false;
+            }
+        });
+        content.addView(btn, lp);
+    }
+
+    // ------------------------------------------------------------------ dialog
+
+    private static void showDialog(final Activity act) {
+        final boolean dark = isDark(act);
+        resolvePalette(dark);
+
+        // Tab headers
+        final Button tabCd = tabButton(act, "Cooldown");
+        final Button tabCr = tabButton(act, "Crater");
+        final Button tabSc = tabButton(act, "Console");
+        LinearLayout tabs = new LinearLayout(act);
+        tabs.setOrientation(LinearLayout.HORIZONTAL);
+        tabs.addView(tabCd, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        tabs.addView(tabCr, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        tabs.addView(tabSc, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+
+        // ---- Cooldown panel ----
+        final LinearLayout cdPanel = new LinearLayout(act);
+        cdPanel.setOrientation(LinearLayout.VERTICAL);
+        TextView hint = new TextView(act);
+        hint.setText("Cooldown multiplier per slot (e.g. 0.8 = 80% of the time). <1 faster, >1 slower, 1 = original.");
+        hint.setTextColor(cSecondary);
+        cdPanel.addView(hint);
+        sFields = new EditText[SLOTS];
+        for (int i = 0; i < SLOTS; i++) {
+            EditText et = numField(act, fmt(Native.getCooldown(i)));
+            cdPanel.addView(labeledRow(act, "Slot " + (i + 1), et));
+            sFields[i] = et;
+        }
+
+        // ---- Crater panel ----
+        final LinearLayout crPanel = new LinearLayout(act);
+        crPanel.setOrientation(LinearLayout.VERTICAL);
+        TextView chdr = new TextView(act);
+        chdr.setText("Crater duration (seconds).");
+        chdr.setTextColor(cSecondary);
+        crPanel.addView(chdr);
+        sLifeField = numField(act, fmt(Native.getCraterLife()));
+        sFadeField = numField(act, fmt(Native.getCraterFade()));
+        crPanel.addView(labeledRow(act, "Lifetime", sLifeField));
+        crPanel.addView(labeledRow(act, "Fade", sFadeField));
+
+        // ---- Console panel (N4b): multi-line script -> Script.run(). Text persists in prefs. ----
+        final SharedPreferences spScript = act.getSharedPreferences("pvzmod_script", Context.MODE_PRIVATE);
+        final LinearLayout scPanel = new LinearLayout(act);
+        scPanel.setOrientation(LinearLayout.VERTICAL);
+        TextView scHint = new TextView(act);
+        scHint.setText("Script (AvZ-style, cs). Triggers: OnCd(w,v) / OnSpawn(w,v) / OnHugeCd(w,v) / OnLevel(v) / Then(+N).  "
+            + "Actions: Cob(r,c) / Plant(name,r,c) / Shovel(r,c).  Cob col may be real (8.5).  "
+            + "Separate actions with ';'.  // or # = comment.");
+        scHint.setTextColor(cSecondary);
+        scPanel.addView(scHint);
+        final EditText scField = new EditText(act);
+        scField.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE
+            | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+        scField.setImeOptions(scField.getImeOptions() | EditorInfo.IME_FLAG_NO_EXTRACT_UI);   // keyboard only, no fullscreen editor
+        scField.setTypeface(android.graphics.Typeface.MONOSPACE);
+        scField.setGravity(Gravity.TOP | Gravity.START);
+        scField.setMinLines(8);
+        scField.setHorizontallyScrolling(false);
+        scField.setTextColor(cText);
+        scField.setText(spScript.getString("text",
+            "OnLevel(300): Cob(2, 8)\nThen(+379):   Plant(iceshroom, 2, 1)\n"));
+        scField.addTextChangedListener(saver(spScript, "text", scField));   // auto-persist
+        scPanel.addView(scField);
+        final TextView scStatus = new TextView(act);
+        scStatus.setTextColor(cSecondary);
+        scPanel.addView(scStatus);
+        final Button scRun   = actionButton(act, "▶ Run");
+        final Button scStop  = actionButton(act, "⏹ Stop");
+        final Button scClear = actionButton(act, "Clear");
+        LinearLayout scBtns = new LinearLayout(act);
+        scBtns.setOrientation(LinearLayout.HORIZONTAL);
+        scBtns.addView(scRun,   new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        scBtns.addView(scStop,  new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        scBtns.addView(scClear, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        scPanel.addView(scBtns);
+        scRun.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                Native.scriptDiag(false);                     // OFF for real runs (frame-perfect)
+                String err = Script.run(scField.getText().toString());
+                if (err == null) { scStatus.setText("Running."); Toast.makeText(act, "Script running", Toast.LENGTH_SHORT).show(); }
+                else { scStatus.setText("Error:\n" + err); Toast.makeText(act, "Syntax error - see details in tab", Toast.LENGTH_SHORT).show(); }
+            }
+        });
+        scStop.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) { Native.scriptStop(); scStatus.setText("Stopped."); }
+        });
+        scClear.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) { scField.setText(""); scStatus.setText(""); }
+        });
+
+        // Panels stacked; only one visible. Whole dialog is a single ScrollView.
+        FrameLayout body = new FrameLayout(act);
+        body.addView(cdPanel);
+        body.addView(crPanel);
+        body.addView(scPanel);
+
+        LinearLayout ll = new LinearLayout(act);
+        ll.setOrientation(LinearLayout.VERTICAL);
+        int pad = dp(act, 12);
+        ll.setPadding(pad, pad, pad, pad);
+        ll.addView(tabs);
+        ll.addView(body);
+        ScrollView sv = new ScrollView(act);
+        sv.addView(ll);
+
+        // Tab switching (3 tabs: Cooldown / Crater / Console)
+        tabCd.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                cdPanel.setVisibility(View.VISIBLE); crPanel.setVisibility(View.GONE); scPanel.setVisibility(View.GONE);
+                styleTab(tabCd, true); styleTab(tabCr, false); styleTab(tabSc, false);
+            }
+        });
+        tabCr.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                cdPanel.setVisibility(View.GONE); crPanel.setVisibility(View.VISIBLE); scPanel.setVisibility(View.GONE);
+                styleTab(tabCd, false); styleTab(tabCr, true); styleTab(tabSc, false);
+            }
+        });
+        tabSc.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                cdPanel.setVisibility(View.GONE); crPanel.setVisibility(View.GONE); scPanel.setVisibility(View.VISIBLE);
+                styleTab(tabCd, false); styleTab(tabCr, false); styleTab(tabSc, true);
+            }
+        });
+        crPanel.setVisibility(View.GONE); scPanel.setVisibility(View.GONE);   // default = Cooldown tab
+        styleTab(tabCd, true); styleTab(tabCr, false); styleTab(tabSc, false);
+
+        // Custom action row: kept HORIZONTAL (AlertDialog's built-in button bar auto-stacks the 3
+        // buttons vertically when their labels don't fit on one line -- wasting height in landscape).
+        // Each button gets equal weight; the row is pinned below the scrolling body.
+        final Button btnReload = actionButton(act, "Reload");
+        final Button btnClose  = actionButton(act, "Close");
+        final Button btnApply  = actionButton(act, "Apply");
+        LinearLayout btnRow = new LinearLayout(act);
+        btnRow.setOrientation(LinearLayout.HORIZONTAL);
+        int bpad = dp(act, 8);
+        btnRow.setPadding(bpad, 0, bpad, bpad);
+        btnRow.addView(btnReload, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        btnRow.addView(btnClose,  new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        btnRow.addView(btnApply,  new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+
+        // Mod#9 Pha3 ICE3 calibration row: [cd][dly][slot][gRow][gCol] + ICE3 button.
+        // Values persist in SharedPreferences so re-opening the dialog keeps your last test setup.
+        final SharedPreferences sp = act.getSharedPreferences("pvzmod_ice3", Context.MODE_PRIVATE);
+        final EditText fN1 = numField(act, sp.getString("cd",   "400")); fN1.setHint("cd");
+        final EditText fN2 = numField(act, sp.getString("dly",  "380")); fN2.setHint("dly");
+        final EditText fSlot = numField(act, sp.getString("slot", "0")); fSlot.setHint("slot");
+        final EditText fGR = numField(act, sp.getString("gRow",  "2"));  fGR.setHint("gRow");
+        final EditText fGC = numField(act, sp.getString("gCol",  "8"));  fGC.setHint("gCol");
+        // Auto-save every field to prefs on any edit (incl. the +/- nudge buttons below).
+        fN1.addTextChangedListener(saver(sp, "cd", fN1));
+        fN2.addTextChangedListener(saver(sp, "dly", fN2));
+        fSlot.addTextChangedListener(saver(sp, "slot", fSlot));
+        fGR.addTextChangedListener(saver(sp, "gRow", fGR));
+        fGC.addTextChangedListener(saver(sp, "gCol", fGC));
+        // N2 test: plant name field (persisted). Btn 🌿 plants it by name at r3,c5.
+        final EditText fPlant = new EditText(act);
+        fPlant.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+        fPlant.setImeOptions(fPlant.getImeOptions() | EditorInfo.IME_FLAG_NO_EXTRACT_UI);   // keyboard only
+        fPlant.setText(sp.getString("pname", "cherrybomb"));
+        fPlant.setTextColor(cText);
+        fPlant.addTextChangedListener(saver(sp, "pname", fPlant));
+        final Button btnIce = actionButton(act, "ICE3");
+        LinearLayout iceRow = new LinearLayout(act);
+        iceRow.setOrientation(LinearLayout.HORIZONTAL);
+        int ip = dp(act, 6); iceRow.setPadding(ip, 0, ip, 0);
+        iceRow.addView(fN1,   new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        iceRow.addView(fN2,   new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        iceRow.addView(fSlot, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        iceRow.addView(fGR,   new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        iceRow.addView(fGC,   new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        iceRow.addView(btnIce,new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1.3f));
+        final Button btnIceL = actionButton(act, "L");
+        iceRow.addView(btnIceL,new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 0.8f));
+        btnIce.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                int n1 = (int) parse(fN1.getText().toString(), 400);
+                int n2 = (int) parse(fN2.getText().toString(), 380);
+                int slot = (int) parse(fSlot.getText().toString(), 0);
+                int gr = (int) parse(fGR.getText().toString(), 2);
+                int gc = (int) parse(fGC.getText().toString(), 8);
+                Native.armIce3(n1, n2, slot, gr, gc);
+                Toast.makeText(act, "ICE3 armed: cd<=" + n1 + "  dly=" + n2 + "cs  slot" + slot + "  garg(" + gr + "," + gc + ")", Toast.LENGTH_LONG).show();
+            }
+        });
+        // Steel proof (SinceLevelStart): cob at SinceLevelStart==(now+N1), ice at +N2. Logs measured DELTA.
+        btnIceL.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                int n1 = (int) parse(fN1.getText().toString(), 300);   // cobDelay from now
+                int n2 = (int) parse(fN2.getText().toString(), 379);   // dly (cob->ice)
+                int slot = (int) parse(fSlot.getText().toString(), 0);
+                int gr = (int) parse(fGR.getText().toString(), 2);
+                int gc = (int) parse(fGC.getText().toString(), 8);
+                Native.armIce3Level(n1, n2, slot, gr, gc);
+                Toast.makeText(act, "ICE3-L: cob@+ " + n1 + "cs, ice@+" + (n1 + n2) + " (SinceLevelStart)  dly=" + n2, Toast.LENGTH_LONG).show();
+            }
+        });
+
+        // dly nudge row: adjust the ice delay by +/- without popping the numeric keyboard (which
+        // hides the landscape play area). Each tap edits fN2; the TextWatcher persists it automatically.
+        LinearLayout dlyRow = new LinearLayout(act);
+        dlyRow.setOrientation(LinearLayout.HORIZONTAL);
+        dlyRow.setPadding(ip, 0, ip, 0);
+        TextView dlyLbl = new TextView(act);
+        dlyLbl.setText("dly");
+        dlyLbl.setTextColor(cSecondary);
+        dlyLbl.setGravity(Gravity.CENTER);
+        dlyRow.addView(dlyLbl, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 0.6f));
+        final int[] steps = { -5, -1, +1, +5 };
+        for (final int st : steps) {
+            Button nb = actionButton(act, (st > 0 ? "+" : "") + st);
+            nb.setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    int cur = (int) parse(fN2.getText().toString(), 380) + st;
+                    if (cur < 0) cur = 0;
+                    fN2.setText(String.valueOf(cur));   // fires TextWatcher -> saves to prefs
+                    Toast.makeText(act, "dly = " + cur + " cs", Toast.LENGTH_SHORT).show();
+                }
+            });
+            dlyRow.addView(nb, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        }
+        dlyRow.addView(fPlant, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 2.2f));  // N2 plant-name field
+        btnName.setOnClickListener(new View.OnClickListener() {   // Mod#9 N2 TEMP: plant by name at r3,c5
+            public void onClick(View v) {
+                String nm = fPlant.getText().toString().trim();
+                int t = Native.typeOf(nm);
+                Native.plantByName(nm, 3, 5);
+                Toast.makeText(act, t >= 0 ? ("plant '" + nm + "' (type " + t + ") -> r3c5") : ("ten khong biet: " + nm), Toast.LENGTH_SHORT).show();
+            }
+        });
+
+        // Mod#9 N4 TEMP row: run a hardcoded script (validates engine + delta), stop, and a direct shovel test.
+        final Button btnScr    = actionButton(act, "▶Scr");
+        final Button btnStop   = actionButton(act, "⏹");
+        final Button btnShovel = actionButton(act, "⛏");
+        LinearLayout n4Row = new LinearLayout(act);
+        n4Row.setOrientation(LinearLayout.HORIZONTAL);
+        n4Row.setPadding(ip, 0, ip, 0);
+        n4Row.addView(btnScr,    new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        n4Row.addView(btnStop,   new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        n4Row.addView(btnShovel, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        // Test script: OnLevel(300)->Cob, then +379cs->Ice. The logged cs of the two SCRIPT exec lines must
+        // differ by exactly 379 (same tick-perfect guarantee as ICE3-L), proving the engine end-to-end.
+        final String testScript =
+            "OnLevel(300): Cob(2, 8)\n" +
+            "Then(+379):   Plant(iceshroom, 2, 1)\n";
+        btnScr.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                Native.scriptDiag(true);
+                String err = Script.run(testScript);
+                Toast.makeText(act, err == null ? "Script running: OnLevel(300)->Cob, +379->Ice (logcat: DELTA should be 379)"
+                                                : ("Syntax error:\n" + err), Toast.LENGTH_LONG).show();
+            }
+        });
+        btnStop.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) { Native.scriptStop(); Toast.makeText(act, "Script stopped", Toast.LENGTH_SHORT).show(); }
+        });
+        btnShovel.setOnClickListener(new View.OnClickListener() {   // test shovel effect + sound
+            public void onClick(View v) { Native.shovel(3, 4); Toast.makeText(act, "shovel r3,c4 (watch dust + sound)", Toast.LENGTH_SHORT).show(); }
+        });
+
+        // Root = scrolling body (weight 1) + fixed ICE3 row + dly-nudge row + N4 row + button row.
+        LinearLayout root = new LinearLayout(act);
+        root.setOrientation(LinearLayout.VERTICAL);
+        root.addView(sv,     new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        root.addView(iceRow, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        root.addView(dlyRow, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        root.addView(n4Row,  new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        root.addView(btnRow, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+
+        int theme = dark ? android.R.style.Theme_DeviceDefault_Dialog_Alert
+                         : android.R.style.Theme_DeviceDefault_Light_Dialog_Alert;
+        AlertDialog.Builder b = new AlertDialog.Builder(act, theme);
+        b.setTitle("CD Mod");
+        b.setView(root);
+        final AlertDialog dlg = b.create();
+        dlg.show();
+
+        btnApply.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                for (int i = 0; i < SLOTS; i++) {
+                    double val = parse(sFields[i].getText().toString(), 1.0);
+                    if (val < 0) val = 0;
+                    if (val > 10000) val = 10000;
+                    Native.setCooldown(i, val);
+                }
+                double life = parse(sLifeField.getText().toString(), Native.getCraterLife());
+                double fade = parse(sFadeField.getText().toString(), Native.getCraterFade());
+                if (life < 0) life = 0;
+                if (fade < 0) fade = 0;
+                Native.setCraterLife(life);
+                Native.setCraterFade(fade);
+                for (int i = 0; i < SLOTS; i++) sFields[i].setText(fmt(Native.getCooldown(i)));
+                sLifeField.setText(fmt(Native.getCraterLife()));
+                sFadeField.setText(fmt(Native.getCraterFade()));
+                Toast.makeText(act, "Applied (RAM). Edit cooldown.txt to make it permanent.", Toast.LENGTH_SHORT).show();
+            }
+        });
+        btnReload.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                for (int i = 0; i < SLOTS; i++) Native.setCooldown(i, 1.0);
+                Native.setCraterLife(180.0);
+                Native.setCraterFade(90.0);
+                loadFromFile();
+                for (int i = 0; i < SLOTS; i++) sFields[i].setText(fmt(Native.getCooldown(i)));
+                sLifeField.setText(fmt(Native.getCraterLife()));
+                sFadeField.setText(fmt(Native.getCraterFade()));
+                Toast.makeText(act, "Reloaded from cooldown.txt", Toast.LENGTH_SHORT).show();
+            }
+        });
+        btnClose.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) { dlg.dismiss(); }
+        });
+        btnFire.setOnClickListener(new View.OnClickListener() {   // Mod#9 Pha1 TEMP: fire first ready cob -> (3,8)
+            public void onClick(View v) {
+                Native.fireCob(0, 0, 3, 8);   // src 0,0 = first ready cob; drop at row 3, col 8
+                Toast.makeText(act, "fireCob -> (r3,c8)", Toast.LENGTH_SHORT).show();
+            }
+        });
+        btnPlant.setOnClickListener(new View.OnClickListener() {  // Mod#9 Pha2 TEMP: plant seed slot 0 at (3,4)
+            public void onClick(View v) {
+                Native.plantCard(0, 3, 4);   // slot 0, row 3, col 4
+                Toast.makeText(act, "plantCard(slot0 -> r3,c4)", Toast.LENGTH_SHORT).show();
+            }
+        });
+        btnSched.setOnClickListener(new View.OnClickListener() {  // Mod#9 Pha3 TEMP: wave-trigger test + wave logging
+            public void onClick(View v) {
+                Native.waveDiag(true);                 // log (curWave, countdown) every 15 ticks -> calibrate
+                Native.schedClear();
+                Native.schedAdd(0, 1, 0, 0, 3, 8);     // fire a cob -> (3,8) when the trigger hits
+                Native.schedStartAtWave(0, 200);       // curWave==0 (before wave 1) && countdown<=200 cs
+                Toast.makeText(act, "wave-trig armed @w0 cd<=200 (+diag)", Toast.LENGTH_SHORT).show();
+            }
+        });
+    }
+
+    // Flat, theme-coloured action button for the custom horizontal button row.
+    private static Button actionButton(Activity act, String text) {
+        Button btn = new Button(act);
+        btn.setText(text);
+        btn.setAllCaps(false);
+        btn.setTextColor(cAccent);
+        btn.setBackgroundColor(0x00000000);   // transparent (flat, like native dialog buttons)
+        return btn;
+    }
+
+    // ------------------------------------------------------------------ views
+
+    private static Button tabButton(Activity act, String text) {
+        Button b = new Button(act);
+        b.setText(text);
+        b.setAllCaps(false);
+        return b;
+    }
+
+    private static void styleTab(Button b, boolean active) {
+        if (active) {
+            b.setBackgroundColor(cAccent);
+            b.setTextColor(cTabActiveText);
+            b.setTypeface(Typeface.DEFAULT_BOLD);
+        } else {
+            b.setBackgroundColor(cTabInactive);
+            b.setTextColor(cSecondary);
+            b.setTypeface(Typeface.DEFAULT);
+        }
+    }
+
+    private static EditText numField(Activity act, String value) {
+        EditText et = new EditText(act);
+        et.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL);
+        et.setImeOptions(et.getImeOptions() | EditorInfo.IME_FLAG_NO_EXTRACT_UI);   // keyboard only, no fullscreen editor
+        et.setText(value);
+        et.setTextColor(cText);
+        return et;
+    }
+
+    private static LinearLayout labeledRow(Activity act, String label, EditText et) {
+        LinearLayout row = new LinearLayout(act);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        TextView lbl = new TextView(act);
+        lbl.setText(label);
+        lbl.setTextColor(cText);
+        lbl.setWidth(dp(act, 68));
+        et.setLayoutParams(new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        row.addView(lbl);
+        row.addView(et);
+        return row;
+    }
+
+    // ------------------------------------------------------------------ config
+
+    /** Feature 3: write a default cooldown.txt if none exists yet. */
+    private static void ensureConfigFile() {
+        try {
+            if (sCfgFile == null || sCfgFile.exists()) return;
+            File parent = sCfgFile.getParentFile();
+            if (parent != null && !parent.exists()) parent.mkdirs();
+            StringBuilder sb = new StringBuilder();
+            sb.append("# PvZ CD Mod config\n");
+            sb.append("# Cooldown multiplier per slot: <1 faster, >1 slower, 1 = original.\n");
+            for (int i = 1; i <= SLOTS; i++) sb.append("Slot ").append(i).append(": 1\n");
+            sb.append("# Crater duration (seconds)\n");
+            sb.append("CraterLifetime: 180\n");
+            sb.append("CraterFade: 90\n");
+            BufferedWriter w = new BufferedWriter(new FileWriter(sCfgFile));
+            try { w.write(sb.toString()); } finally { w.close(); }
+        } catch (Throwable t) {}
+    }
+
+    /**
+     * Parse cooldown.txt:
+     *   "Slot N: value"      -> setCooldown(N-1, value)
+     *   "CraterLifetime: s"  -> setCraterLife(s)   (seconds)
+     *   "CraterFade: s"      -> setCraterFade(s)   (seconds)
+     * Unknown / comment (#) / blank lines ignored.
+     */
+    private static void loadFromFile() {
+        if (sCfgFile == null || !sCfgFile.exists()) return;
+        BufferedReader r = null;
+        try {
+            r = new BufferedReader(new FileReader(sCfgFile));
+            String line;
+            while ((line = r.readLine()) != null) {
+                line = line.trim();
+                if (line.length() == 0 || line.charAt(0) == '#') continue;
+                int colon = line.indexOf(':');
+                if (colon < 0) continue;
+                String key = line.substring(0, colon).trim();
+                String right = line.substring(colon + 1).trim();
+                String klow = key.toLowerCase(Locale.US);
+                try {
+                    if (klow.startsWith("slot")) {
+                        int n = Integer.parseInt(key.substring(4).trim());
+                        if (n >= 1 && n <= SLOTS) Native.setCooldown(n - 1, Double.parseDouble(right));
+                    } else if (klow.equals("craterlifetime")) {
+                        Native.setCraterLife(Double.parseDouble(right));
+                    } else if (klow.equals("craterfade")) {
+                        Native.setCraterFade(Double.parseDouble(right));
+                    }
+                } catch (NumberFormatException ignore) {}
+            }
+        } catch (Throwable t) {
+        } finally {
+            if (r != null) try { r.close(); } catch (Throwable ignore) {}
+        }
+    }
+
+    // ------------------------------------------------------------------ util
+
+    private static double parse(String s, double def) {
+        try { return Double.parseDouble(s.trim()); } catch (Throwable t) { return def; }
+    }
+
+    // TextWatcher that persists an EditText's value under `key` on every change.
+    private static android.text.TextWatcher saver(final SharedPreferences sp, final String key, final EditText et) {
+        return new android.text.TextWatcher() {
+            public void afterTextChanged(android.text.Editable s) {
+                sp.edit().putString(key, et.getText().toString()).apply();
+            }
+            public void beforeTextChanged(CharSequence s, int a, int b, int c) {}
+            public void onTextChanged(CharSequence s, int a, int b, int c) {}
+        };
+    }
+
+    private static String fmt(double d) {
+        if (d == Math.rint(d) && !Double.isInfinite(d)) return String.valueOf((long) d);
+        String s = String.format(Locale.US, "%.4f", d);
+        while (s.endsWith("0")) s = s.substring(0, s.length() - 1);
+        if (s.endsWith(".")) s = s.substring(0, s.length() - 1);
+        return s;
+    }
+
+    private static int dp(Activity act, int v) {
+        return (int) (v * act.getResources().getDisplayMetrics().density);
+    }
+}
